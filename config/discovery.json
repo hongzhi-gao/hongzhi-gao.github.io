@@ -3,15 +3,15 @@
   "repositories": {
     "apache/iotdb": {
       "head": "96a0c6d39093b629e3478b39ba58c398c0797358",
-      "scannedAt": "2026-11-28T10:40:13.162Z"
+      "scannedAt": "2026-11-29T10:42:58.372Z"
     },
     "apache/tsfile": {
       "head": "405a13b868054c3d96aae64ed3c9f771f211e4a3",
-      "scannedAt": "2026-11-28T10:40:13.162Z"
+      "scannedAt": "2026-11-29T10:42:58.372Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "ab2595576a0b6469bea1fb7e12476937eb949dc5",
-      "scannedAt": "2026-11-28T10:40:13.162Z"
+      "head": "d936855e3ae087cd013bf75855fb85c38b87875f",
+      "scannedAt": "2026-11-29T10:42:58.372Z"
     }
   },
   "records": [
