@@ -2,16 +2,16 @@
   "version": 1,
   "repositories": {
     "apache/iotdb": {
-      "head": "96a0c6d39093b629e3478b39ba58c398c0797358",
-      "scannedAt": "2026-11-29T10:42:58.372Z"
+      "head": "dd4a247e5e57ad7eb8a9bdc244793207744da552",
+      "scannedAt": "2026-11-30T11:57:14.807Z"
     },
     "apache/tsfile": {
-      "head": "405a13b868054c3d96aae64ed3c9f771f211e4a3",
-      "scannedAt": "2026-11-29T10:42:58.372Z"
+      "head": "37e0d0601d51595e7545da1d8830b44d6ef9976b",
+      "scannedAt": "2026-11-30T11:57:14.807Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "d936855e3ae087cd013bf75855fb85c38b87875f",
-      "scannedAt": "2026-11-29T10:42:58.372Z"
+      "head": "8711b303a21c83a9305f476a019d5593b17cc2e0",
+      "scannedAt": "2026-11-30T11:57:14.807Z"
     }
   },
   "records": [
@@ -2023,6 +2023,69 @@
       ]
     },
     {
+      "id": "apache/iotdb:dd4a247e5e57ad7eb8a9bdc244793207744da552",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "96a0c6d39093b629e3478b39ba58c398c0797358",
+      "head": "dd4a247e5e57ad7eb8a9bdc244793207744da552",
+      "kind": "high-risk",
+      "paths": [
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/buffer/TimeSeriesMetadataCache.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/schedule/CompactionWorker.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/tsfile/TsFileResource.java"
+      ]
+    },
+    {
+      "id": "apache/tsfile:37e0d0601d51595e7545da1d8830b44d6ef9976b",
+      "project": "iotdb-tsfile",
+      "repo": "apache/tsfile",
+      "base": "405a13b868054c3d96aae64ed3c9f771f211e4a3",
+      "head": "37e0d0601d51595e7545da1d8830b44d6ef9976b",
+      "kind": "architecture",
+      "paths": [
+        "cpp/src/common/datatype/date_converter.h",
+        "cpp/src/common/tsblock/tsblock.cc",
+        "cpp/src/common/tsblock/tsblock.h",
+        "cpp/src/common/tsfile_common.h",
+        "cpp/src/encoding/encode_utils.h",
+        "cpp/src/encoding/fire.h",
+        "cpp/src/encoding/int32_sprintz_decoder.h",
+        "cpp/src/encoding/int32_sprintz_encoder.h",
+        "cpp/src/encoding/int64_sprintz_decoder.h",
+        "cpp/src/encoding/int64_sprintz_encoder.h",
+        "cpp/src/encoding/ts2diff_decoder.h",
+        "cpp/src/file/tsfile_io_reader.cc",
+        "cpp/src/file/tsfile_io_reader.h",
+        "cpp/src/reader/qds_with_timegenerator.cc",
+        "cpp/src/reader/qds_with_timegenerator.h",
+        "cpp/src/reader/qds_without_timegenerator.cc",
+        "cpp/src/utils/date_utils.h",
+        "cpp/src/writer/tsfile_writer.cc",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/decoder/DeltaBinaryDecoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/decoder/IntSprintzDecoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/decoder/LongSprintzDecoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/encoder/BitmapEncoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/encoder/DeltaBinaryEncoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/encoder/DoubleSprintzEncoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/encoder/FloatSprintzEncoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/encoder/IntRleEncoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/encoder/IntSprintzEncoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/encoder/IntZigzagEncoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/encoder/LongRleEncoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/encoder/LongSprintzEncoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/encoder/LongZigzagEncoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/encoder/RegularDataEncoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/encoder/SprintzEncoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/external/commons/io/FileUtils.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/read/filter/operator/ExtractValueFilterOperators.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/utils/BytesUtils.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/utils/FixedWidthDataInputStreamReader.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/utils/ReadWriteIOUtils.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/utils/TimeDuration.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/write/record/Tablet.java"
+      ]
+    },
+    {
       "id": "apache/tsfile:906",
       "project": "iotdb-tsfile",
       "repo": "apache/tsfile",
@@ -2034,6 +2097,56 @@
         "java/tsfile/src/main/java/org/apache/tsfile/read/query/dataset/DataSetWithoutTimeGenerator.java",
         "java/tsfile/src/main/java/org/apache/tsfile/utils/LongHeapPriorityQueue.java",
         "java/tsfile/src/main/java/org/apache/tsfile/utils/LongOpenHashSet.java"
+      ]
+    },
+    {
+      "id": "kvcache-ai/Mooncake:8711b303a21c83a9305f476a019d5593b17cc2e0",
+      "project": "mooncake-store",
+      "repo": "kvcache-ai/Mooncake",
+      "base": "d936855e3ae087cd013bf75855fb85c38b87875f",
+      "head": "8711b303a21c83a9305f476a019d5593b17cc2e0",
+      "kind": "high-risk",
+      "paths": [
+        "mooncake-store/include/client_service.h",
+        "mooncake-store/include/config/bucket_backend_config.h",
+        "mooncake-store/include/config/offload_config.h",
+        "mooncake-store/include/engram_coordinator.h",
+        "mooncake-store/include/eviction/coordinator.h",
+        "mooncake-store/include/file_interface.h",
+        "mooncake-store/include/master_client.h",
+        "mooncake-store/include/master_config.h",
+        "mooncake-store/include/master_service.h",
+        "mooncake-store/include/object_metadata.h",
+        "mooncake-store/include/rpc_service.h",
+        "mooncake-store/include/rpc_types.h",
+        "mooncake-store/include/storage_backend.h",
+        "mooncake-store/include/task_manager.h",
+        "mooncake-store/include/transfer_task.h",
+        "mooncake-store/src/CMakeLists.txt",
+        "mooncake-store/src/client_service.cpp",
+        "mooncake-store/src/config/bucket_backend_config.cpp",
+        "mooncake-store/src/engram/CMakeLists.txt",
+        "mooncake-store/src/engram/__init__.py",
+        "mooncake-store/src/engram/local/CMakeLists.txt",
+        "mooncake-store/src/engram/local/engram_local_cuda.cpp",
+        "mooncake-store/src/engram/local/engram_local_cuda.cu",
+        "mooncake-store/src/engram/remote/__init__.py",
+        "mooncake-store/src/engram/remote/control.py",
+        "mooncake-store/src/engram/remote/deepep_rdma/DEEP_EP_LICENSE",
+        "mooncake-store/src/engram/remote/deepep_rdma/__init__.py",
+        "mooncake-store/src/engram/remote/deepep_rdma/backend.py",
+        "mooncake-store/src/engram/remote/deepep_rdma/bridge.cpp",
+        "mooncake-store/src/engram/remote/deepep_rdma/jit.py",
+        "mooncake-store/src/engram/remote/deepep_rdma/kernels.py",
+        "mooncake-store/src/engram/remote/deepep_rdma/layout.py",
+        "mooncake-store/src/engram/remote/deepep_rdma/local_share.py",
+        "mooncake-store/src/engram/remote/rendezvous.py",
+        "mooncake-store/src/eviction/coordinator.cpp",
+        "mooncake-store/src/file_storage.cpp",
+        "mooncake-store/src/master.cpp",
+        "mooncake-store/src/master_client.cpp",
+        "mooncake-store/src/master_service.cpp",
+        "mooncake-store/src/rpc_service.cpp"
       ]
     },
     {
