@@ -2,19 +2,39 @@
   "version": 1,
   "repositories": {
     "apache/iotdb": {
-      "head": "dd4a247e5e57ad7eb8a9bdc244793207744da552",
-      "scannedAt": "2026-11-30T11:57:14.807Z"
+      "head": "585d88d72ed217846eee813986ca76a772d53a82",
+      "scannedAt": "2026-12-01T19:37:59.509Z"
     },
     "apache/tsfile": {
-      "head": "37e0d0601d51595e7545da1d8830b44d6ef9976b",
-      "scannedAt": "2026-11-30T11:57:14.807Z"
+      "head": "f7a60f1972279da84416cd998523b7837a83e504",
+      "scannedAt": "2026-12-01T19:37:59.509Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "8711b303a21c83a9305f476a019d5593b17cc2e0",
-      "scannedAt": "2026-11-30T11:57:14.807Z"
+      "head": "c4c125986442e48a4719d9c0cc062e77e018dd38",
+      "scannedAt": "2026-12-01T19:37:59.509Z"
     }
   },
   "records": [
+    {
+      "key": "apache/iotdb:pull:19477",
+      "repo": "apache/iotdb",
+      "title": "Sync Python SDK source",
+      "date": "2026-12-01T10:39:47Z",
+      "status": "open",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/pull/19477",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:pull:19473",
+      "repo": "apache/iotdb",
+      "title": "Add Python client support for OBJECT columns",
+      "date": "2026-12-01T08:47:56Z",
+      "status": "closed",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/pull/19473",
+      "module": null
+    },
     {
       "key": "kvcache-ai/Mooncake:review:6084682393",
       "repo": "kvcache-ai/Mooncake",
@@ -2006,6 +2026,20 @@
       ]
     },
     {
+      "id": "apache/iotdb:585d88d72ed217846eee813986ca76a772d53a82",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "dd4a247e5e57ad7eb8a9bdc244793207744da552",
+      "head": "585d88d72ed217846eee813986ca76a772d53a82",
+      "kind": "high-risk",
+      "paths": [
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/WriterSafeFrontierTracker.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/DataRegion.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/TsFileProcessor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/load/LoadTsFileSnapshot.java"
+      ]
+    },
+    {
       "id": "apache/iotdb:96a0c6d39093b629e3478b39ba58c398c0797358",
       "project": "iotdb-tsfile",
       "repo": "apache/iotdb",
@@ -2100,6 +2134,36 @@
       ]
     },
     {
+      "id": "apache/tsfile:f7a60f1972279da84416cd998523b7837a83e504",
+      "project": "iotdb-tsfile",
+      "repo": "apache/tsfile",
+      "base": "37e0d0601d51595e7545da1d8830b44d6ef9976b",
+      "head": "f7a60f1972279da84416cd998523b7837a83e504",
+      "kind": "architecture",
+      "paths": [
+        "cpp/src/CMakeLists.txt",
+        "cpp/src/common/config/config.h",
+        "cpp/src/common/schema.h",
+        "cpp/src/encoding/gorilla_decoder.h",
+        "cpp/src/file/cached_random_access_read_file.cc",
+        "cpp/src/file/cached_random_access_read_file.h",
+        "cpp/src/file/s3_random_access_read_file.cc",
+        "cpp/src/file/s3_random_access_read_file.h",
+        "cpp/src/file/s3_signing.cc",
+        "cpp/src/file/s3_signing.h",
+        "cpp/src/reader/aligned_chunk_reader.cc",
+        "cpp/src/utils/CMakeLists.txt",
+        "cpp/src/utils/sha256.cc",
+        "cpp/src/utils/sha256.h",
+        "cpp/src/writer/time_chunk_writer.cc",
+        "cpp/src/writer/time_chunk_writer.h",
+        "cpp/src/writer/time_page_writer.h",
+        "cpp/src/writer/tsfile_writer.cc",
+        "java/tsfile/src/main/java/org/apache/tsfile/utils/BloomFilter.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/utils/Murmur128Hash.java"
+      ]
+    },
+    {
       "id": "kvcache-ai/Mooncake:8711b303a21c83a9305f476a019d5593b17cc2e0",
       "project": "mooncake-store",
       "repo": "kvcache-ai/Mooncake",
@@ -2174,6 +2238,53 @@
         "mooncake-transfer-engine/src/transport/kunpeng_transport/urma/urma_endpoint.cpp",
         "mooncake-transfer-engine/src/transport/rdma_transport/rdma_endpoint.cpp",
         "mooncake-transfer-engine/src/transport/rdma_transport/worker_pool.cpp"
+      ]
+    },
+    {
+      "id": "kvcache-ai/Mooncake:c4c125986442e48a4719d9c0cc062e77e018dd38",
+      "project": "mooncake-store",
+      "repo": "kvcache-ai/Mooncake",
+      "base": "8711b303a21c83a9305f476a019d5593b17cc2e0",
+      "head": "c4c125986442e48a4719d9c0cc062e77e018dd38",
+      "kind": "high-risk",
+      "paths": [
+        "mooncake-store/benchmarks/CMakeLists.txt",
+        "mooncake-store/benchmarks/master_trace_bench.cpp",
+        "mooncake-store/benchmarks/master_trace_gate.py",
+        "mooncake-store/benchmarks/master_trace_runner.py",
+        "mooncake-store/benchmarks/profiles/fast25-conversation.json",
+        "mooncake-store/benchmarks/profiles/fast25-synthetic.json",
+        "mooncake-store/benchmarks/profiles/fast25-toolagent.json",
+        "mooncake-store/benchmarks/profiles/freeinference-agent.json",
+        "mooncake-store/benchmarks/profiles/qwen-bailian-tob.json",
+        "mooncake-store/benchmarks/profiles/qwen3.5-9b-coldfill.json",
+        "mooncake-store/benchmarks/test_master_trace_tools.py",
+        "mooncake-store/benchmarks/tools/run_suite.py",
+        "mooncake-store/benchmarks/tools/trace_to_profile.py",
+        "mooncake-store/include/allocator.h",
+        "mooncake-store/include/master_metric_manager.h",
+        "mooncake-store/include/master_service.h",
+        "mooncake-store/include/real_client.h",
+        "mooncake-store/include/storage/distributed/distributed_storage_backend.h",
+        "mooncake-store/include/storage/distributed/kvcs/kvcs_driver.h",
+        "mooncake-store/include/storage/distributed/kvcs/kvcs_object_storage_adapter.h",
+        "mooncake-store/include/storage/distributed/object_storage_adapter.h",
+        "mooncake-store/include/storage_usage.h",
+        "mooncake-store/src/allocator.cpp",
+        "mooncake-store/src/http_metadata_server.cpp",
+        "mooncake-store/src/master_admin_service.cpp",
+        "mooncake-store/src/master_metric_manager.cpp",
+        "mooncake-store/src/master_service.cpp",
+        "mooncake-store/src/real_client.cpp",
+        "mooncake-store/src/storage/distributed/distributed_storage_backend.cpp",
+        "mooncake-store/src/storage/distributed/kvcs/kvcs_capi_driver.cpp",
+        "mooncake-store/src/storage/distributed/kvcs/kvcs_object_storage_adapter.cpp",
+        "mooncake-store/src/thread_pool.cpp",
+        "mooncake-transfer-engine/nvlink-allocator/nvlink_allocator.cpp",
+        "mooncake-transfer-engine/src/metrics_exporter.cpp",
+        "mooncake-transfer-engine/src/transport/nvlink_transport/nvlink_transport.cpp",
+        "mooncake-transfer-engine/tent/src/metrics/CMakeLists.txt",
+        "mooncake-transfer-engine/tent/src/metrics/tent_metrics.cpp"
       ]
     }
   ],
