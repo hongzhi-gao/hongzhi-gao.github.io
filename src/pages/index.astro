@@ -31,7 +31,7 @@ const descriptions: Record<string,string>={
   </section>
   <section class="atlas-projects shell" id="projects" aria-labelledby="atlas-projects-title">
     <div class="atlas-section-heading">
-      <h2 id="atlas-projects-title">Open source projects</h2>
+      <h2 id="atlas-projects-title">Projects</h2>
     </div>
     <div class="atlas-projects-grid">
       {projects.map(project=>{
@@ -52,6 +52,13 @@ const descriptions: Record<string,string>={
         </article>;
       })}
     </div>
+    <article class="atlas-entry atlas-repository" id="object-storage-inventory" data-atlas-reveal>
+      <div class="atlas-entry-content">
+        <h3>Object Storage Inventory</h3>
+        <p>Distributed inventory generation for S3-compatible object storage.</p>
+        <a class="holo-button holo-button-quiet" data-magnetic href="https://github.com/hongzhi-gao/object-storage-inventory">Private repository on GitHub</a>
+      </div>
+    </article>
   </section>
 </Base>
 
