@@ -275,6 +275,13 @@
   }
 }
 
+@media (761px <= width <= 1024px) {
+  .atlas-site .atlas-nav {
+    flex-wrap: wrap;
+    gap: 0.2rem 1rem;
+  }
+}
+
 @media (max-width: 760px) {
   .atlas-site .site-header {
     height: auto;

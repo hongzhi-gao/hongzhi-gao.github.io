@@ -20,8 +20,10 @@ test('portfolio links to both source maps and draws a responsive Canvas environm
   await expect(page.getByRole('heading',{name:'Hongzhi Gao',exact:true})).toBeVisible();
   for(const href of [iotdb,mooncake]) await expect(page.locator(`main a[href="${href}"]`).first()).toBeVisible();
   const inventory=page.locator('#object-storage-inventory');
+  await expect(page.getByRole('navigation',{name:'Main navigation'}).getByRole('link',{name:'Object Storage Inventory'}))
+    .toHaveAttribute('href','#object-storage-inventory');
   await expect(inventory.getByRole('heading',{name:'Object Storage Inventory'})).toBeVisible();
-  await expect(inventory.getByRole('link',{name:'Private repository on GitHub'}))
+  await expect(inventory.getByRole('link',{name:'View on GitHub'}))
     .toHaveAttribute('href','https://github.com/hongzhi-gao/object-storage-inventory');
   expect(await page.locator('.drawing-preview').count()).toBe(2);
   const canvas=page.locator('[data-holo-canvas]');
