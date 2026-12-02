@@ -171,7 +171,6 @@ export const projectSchema = z
     domain: z.string(),
     description: z.string(),
     accent: z.string().regex(/^#[0-9a-fA-F]{6}$/),
-    presentation: z.literal("architecture-only").optional(),
     repos: z.array(repo).min(1),
     evidence: z.array(evidence).min(1),
     versions: z
@@ -187,7 +186,8 @@ export const projectSchema = z
             compareWith: id.optional(),
           })
           .strict(),
-      ),
+      )
+      .min(1),
     modules: z
       .array(
         z
@@ -198,8 +198,9 @@ export const projectSchema = z
             scenarios: z.array(id).min(1),
           })
           .strict(),
-      ),
-    scenarios: z.array(scenario),
+      )
+      .min(1),
+    scenarios: z.array(scenario).min(1),
     contributions: z.array(contribution),
   })
   .strict();

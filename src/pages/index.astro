@@ -31,7 +31,7 @@ const descriptions: Record<string,string>={
   </section>
   <section class="atlas-projects shell" id="projects" aria-labelledby="atlas-projects-title">
     <div class="atlas-section-heading">
-      <h2 id="atlas-projects-title">Projects</h2>
+      <h2 id="atlas-projects-title">Open source projects</h2>
     </div>
     <div class="atlas-projects-grid">
       {projects.map(project=>{
@@ -48,7 +48,6 @@ const descriptions: Record<string,string>={
               {contributions.map(entry=><li><a href={`https://github.com/${entry.repository}/pull/${entry.number}`}><span>#{entry.number}</span> <span class="contribution-title">{entry.title}</span><small>{entry.status}</small></a></li>)}
             </ul>}
             <a class="holo-button holo-button-quiet" data-magnetic href={path}>Explore architecture</a>
-            {project.presentation==='architecture-only'&&<a href={`https://github.com/${project.repos[0]}`}>View on GitHub</a>}
           </div>
         </article>;
       })}

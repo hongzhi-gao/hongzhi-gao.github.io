@@ -33,7 +33,6 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <a href={home?'#projects':'/#projects'} aria-current={home?'page':undefined}>Projects</a>
   <a href="/projects/iotdb-tsfile/" aria-current={Astro.url.pathname.startsWith('/projects/iotdb-tsfile/')?'page':undefined}>IoTDB &amp; TsFile</a>
   <a href="/projects/mooncake-store/" aria-current={Astro.url.pathname.startsWith('/projects/mooncake-store/')?'page':undefined}>Mooncake Store</a>
-  <a href={home?'#object-storage-inventory':'/#object-storage-inventory'}>Object Storage Inventory</a>
   <a href={galleryPath} aria-current={Astro.url.pathname===galleryPath?'page':undefined}>Gaming Worlds</a>
 </nav>
 {profile.verified&&<a class="holo-button holo-button-quiet atlas-github" data-magnetic href={`https://github.com/${profile.github}`}>GitHub</a>}

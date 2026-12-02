@@ -11,13 +11,13 @@ class ArchitectureCanvas extends HTMLElement {
     const viewport=get("[data-viewport]");
     const drawing=get<SVGSVGElement>("[data-drawing]");
     const camera=get<SVGGElement>("[data-camera]");
-    const panel=this.querySelector<HTMLElement>("#contribution-panel");
-    const contributions=Array.from(this.querySelectorAll<HTMLElement>("[data-contribution]"));
+    const panel=get("#contribution-panel");
+    const contributions=Array.from(panel.querySelectorAll<HTMLElement>("[data-contribution]"));
     const controls=Array.from(this.querySelectorAll<HTMLButtonElement>("[data-track]"));
     const nodes=new Map(Array.from(drawing.querySelectorAll<SVGGElement>("[data-node-id]")).map(node=>[node.dataset.nodeId!,node]));
     const edges=new Map(Array.from(drawing.querySelectorAll<SVGGElement>("[data-edge]")).map(edge=>[edge.dataset.edge!,edge]));
     const pointers=new Map<number,Point>();
-    const panelControl=this.querySelector<HTMLButtonElement>(".diagram-panel-toggle");
+    const panelControl=get<HTMLButtonElement>(".diagram-panel-toggle");
     const fsToggle=get<HTMLButtonElement>("[data-view=fullscreen]");
     let position={x:0,y:0};
     let scale=1;
@@ -75,7 +75,7 @@ class ArchitectureCanvas extends HTMLElement {
       const inspector=get("[data-inspector]");
       inspector.hidden=!info;
       if (info) {
-        if(panel?.hidden&&viewport.clientWidth<750) collapse(false);
+        if(panel.hidden&&viewport.clientWidth<750) collapse(false);
         get("[data-inspector-title]").textContent=info.label+(info.proposal?" · Proposal":"");
         get("[data-inspector-detail]").textContent=info.detail;
         get("[data-inspector-fields]").replaceChildren(...info.fields.map(field=>{
@@ -98,19 +98,17 @@ class ArchitectureCanvas extends HTMLElement {
         item.hidden=!!focus&&!item.dataset.nodeLinks?.split(" ").includes(focus);
         if (!item.hidden) visible++;
       }
-      if(panel) get("[data-no-contributions]").hidden=visible>0;
+      get("[data-no-contributions]").hidden=visible>0;
       highlight();
     }
     const collapse=(closed:boolean) => {
       this.classList.toggle("panel-closed",closed);
-      if(panel) panel.hidden=closed;
+      panel.hidden=closed;
       if(closed){entry=[];highlight()}
-      panelControl?.setAttribute("aria-expanded",String(!closed));
+      panelControl.setAttribute("aria-expanded",String(!closed));
     };
-    if(panel) {
-      if(matchMedia("(max-width: 750px)").matches) collapse(true);
-      for(const button of this.querySelectorAll("[data-panel-toggle]")) button.addEventListener("click",()=>collapse(!panel.hidden));
-    }
+    if(matchMedia("(max-width: 750px)").matches) collapse(true);
+    for(const button of this.querySelectorAll("[data-panel-toggle]")) button.addEventListener("click",()=>collapse(!panel.hidden));
     for(const button of controls) button.addEventListener("click",()=>{
       track=track===button.dataset.track?undefined:button.dataset.track;
       for(const current of controls) current.setAttribute("aria-pressed",String(current.dataset.track===track));
