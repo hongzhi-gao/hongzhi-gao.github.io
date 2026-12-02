@@ -48,17 +48,11 @@ const descriptions: Record<string,string>={
               {contributions.map(entry=><li><a href={`https://github.com/${entry.repository}/pull/${entry.number}`}><span>#{entry.number}</span> <span class="contribution-title">{entry.title}</span><small>{entry.status}</small></a></li>)}
             </ul>}
             <a class="holo-button holo-button-quiet" data-magnetic href={path}>Explore architecture</a>
+            {project.presentation==='architecture-only'&&<a href={`https://github.com/${project.repos[0]}`}>View on GitHub</a>}
           </div>
         </article>;
       })}
     </div>
-    <article class="atlas-entry atlas-repository" id="object-storage-inventory" data-atlas-reveal>
-      <div class="atlas-entry-content">
-        <h3>Object Storage Inventory</h3>
-        <p>Distributed inventory generation for S3-compatible object storage.</p>
-        <a class="holo-button holo-button-quiet" data-magnetic href="https://github.com/hongzhi-gao/object-storage-inventory">View on GitHub</a>
-      </div>
-    </article>
   </section>
 </Base>
 

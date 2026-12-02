@@ -5,7 +5,7 @@ import {projects} from '../../architecture-ir/data';
 ---
 <Base title="Architecture time machine">
 <section class="shell page-intro"><p class="eyebrow">ARCHITECTURE EVOLUTION</p><h1>Time machine</h1><p>Switch between pinned source snapshots to see which components, relationships and behaviors changed.</p></section>
-<div class="shell inner-content">{projects.map(project=><section id={project.id} class="history-block">
+<div class="shell inner-content">{projects.filter(project=>project.versions.some(version=>version.compareWith)).map(project=><section id={project.id} class="history-block">
 <h2>{project.name}</h2>
 {project.versions.filter(item=>item.compareWith).map(version=>{
   const before=project.versions.find(item=>item.id===version.compareWith)!;

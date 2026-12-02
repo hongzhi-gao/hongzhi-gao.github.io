@@ -1,0 +1,612 @@
+{
+  "version": 1,
+  "id": "object-storage-inventory",
+  "width": 1440,
+  "height": 670,
+  "overview": "Distributed S3 inventory from leased prefix scans to verified CSV or JSONL output.",
+  "pins": [
+    "architecture"
+  ],
+  "groups": [
+    {
+      "id": "scheduler",
+      "title": "Scheduler",
+      "note": "HTTP API, leader tenure and merge pipeline",
+      "rect": [
+        26,
+        30,
+        422,
+        410
+      ]
+    },
+    {
+      "id": "coordination",
+      "title": "etcd quorum",
+      "note": "Lease-backed claims and persisted checkpoints",
+      "rect": [
+        494,
+        30,
+        386,
+        410
+      ]
+    },
+    {
+      "id": "workers",
+      "title": "Worker processes",
+      "note": "Parallel shard scans with independent leases",
+      "rect": [
+        929,
+        30,
+        485,
+        410
+      ]
+    },
+    {
+      "id": "storage",
+      "title": "S3-compatible object storage",
+      "note": "Separate source and output buckets",
+      "rect": [
+        26,
+        483,
+        1388,
+        165
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "api",
+      "label": "Scheduler HTTP API",
+      "caption": "Create inventory and read progress",
+      "shape": "interface",
+      "group": "scheduler",
+      "rect": [
+        49,
+        86,
+        374,
+        62
+      ],
+      "evidence": [
+        "api"
+      ],
+      "detail": "Any scheduler can serve queries. Mutating requests require the current leader.",
+      "fields": [
+        "POST /api/v1/jobs",
+        "GET /api/v1/jobs/{job_id}"
+      ]
+    },
+    {
+      "id": "planner",
+      "label": "PrefixPlanner.Plan",
+      "caption": "Plan disjoint prefix shards",
+      "shape": "tree",
+      "group": "scheduler",
+      "rect": [
+        49,
+        168,
+        374,
+        62
+      ],
+      "evidence": [
+        "planner",
+        "jobs"
+      ],
+      "detail": "The planner validates prefixes and fans out recursive paths. Store.Create writes shard definitions in batches before publishing the job and active index.",
+      "fields": [
+        "JobConfig",
+        "ShardSpec",
+        "fanout"
+      ]
+    },
+    {
+      "id": "leader",
+      "label": "Leader controller",
+      "caption": "Reconcile jobs and expired attempts",
+      "shape": "service",
+      "group": "scheduler",
+      "rect": [
+        49,
+        255,
+        374,
+        62
+      ],
+      "evidence": [
+        "schedule",
+        "election"
+      ],
+      "detail": "The scheduler runs reconciliation under the leader lease. Reconciliation reaps expired claims and schedules merge after all shards complete.",
+      "fields": [
+        "runTenure",
+        "Reconcile",
+        "Leadership.Comparisons"
+      ]
+    },
+    {
+      "id": "merge",
+      "label": "Merger.Merge",
+      "caption": "Verify and stream committed parts",
+      "shape": "merge",
+      "group": "scheduler",
+      "rect": [
+        49,
+        346,
+        374,
+        62
+      ],
+      "evidence": [
+        "merge",
+        "publish"
+      ],
+      "detail": "The merger reads committed part indexes, validates counts and checksums, and streams records to a temporary CSV or JSONL file. FinishMerge publishes the manifest pointer only after the uploads complete.",
+      "fields": [
+        "WalkParts",
+        "SHA-256",
+        "FinishMerge"
+      ]
+    },
+    {
+      "id": "leader-key",
+      "label": "Leader lease",
+      "caption": "Leadership identity and revision",
+      "shape": "cluster",
+      "group": "coordination",
+      "rect": [
+        520,
+        86,
+        333,
+        62
+      ],
+      "evidence": [
+        "election"
+      ],
+      "detail": "Scheduler ownership is verified using the election record and revision. Leader-only writes check ownership at the transaction boundary.",
+      "fields": [
+        "Leadership",
+        "lease ID",
+        "epoch"
+      ]
+    },
+    {
+      "id": "jobs",
+      "label": "Jobs and shard metadata",
+      "caption": "Configuration, run and publish state",
+      "shape": "map",
+      "group": "coordination",
+      "rect": [
+        520,
+        168,
+        333,
+        62
+      ],
+      "evidence": [
+        "jobs",
+        "publish"
+      ],
+      "detail": "The metadata store publishes the job and active index together. Control operations can invalidate outstanding attempts by advancing the run generation.",
+      "fields": [
+        "/jobs",
+        "/active",
+        "/shards"
+      ]
+    },
+    {
+      "id": "claim",
+      "label": "Shard claims",
+      "caption": "Worker lease and attempt generation",
+      "shape": "queue",
+      "group": "coordination",
+      "rect": [
+        520,
+        255,
+        333,
+        62
+      ],
+      "evidence": [
+        "claim"
+      ],
+      "detail": "Workers scan the active index and claim eligible shards with an etcd lease. Claim keys are fenced by run and attempt identity.",
+      "fields": [
+        "/claims",
+        "run generation",
+        "lease"
+      ]
+    },
+    {
+      "id": "checkpoint",
+      "label": "CommitPage transaction",
+      "caption": "Part index and resume cursor",
+      "shape": "log",
+      "group": "coordination",
+      "rect": [
+        520,
+        346,
+        333,
+        62
+      ],
+      "evidence": [
+        "checkpoint",
+        "worker"
+      ],
+      "detail": "A transaction checks the current job and claim, then records the committed part indexes and advances the shard continuation token. A worker resumes from the last committed page.",
+      "fields": [
+        "/pages",
+        "continuation token",
+        "counts"
+      ]
+    },
+    {
+      "id": "worker",
+      "label": "Worker pool",
+      "caption": "Claim and renew independently",
+      "shape": "cluster",
+      "group": "workers",
+      "rect": [
+        955,
+        86,
+        432,
+        62
+      ],
+      "evidence": [
+        "worker",
+        "claim"
+      ],
+      "detail": "Worker routines claim and renew leased shards directly through etcd.",
+      "fields": [
+        "Worker.Run",
+        "pull",
+        "process"
+      ]
+    },
+    {
+      "id": "scanner",
+      "label": "scanner.Next",
+      "caption": "Page through one shard",
+      "shape": "queue",
+      "group": "workers",
+      "rect": [
+        955,
+        168,
+        432,
+        62
+      ],
+      "evidence": [
+        "scan",
+        "list"
+      ],
+      "detail": "The scanner lists a prefix using ListObjectsV2. It uses an exclusion marker on the first request where applicable and then follows continuation tokens.",
+      "fields": [
+        "ListObjectsV2",
+        "Prefix",
+        "ContinuationToken"
+      ]
+    },
+    {
+      "id": "writer",
+      "label": "Writer.WritePage",
+      "caption": "Upload and read back page parts",
+      "shape": "file",
+      "group": "workers",
+      "rect": [
+        955,
+        255,
+        432,
+        62
+      ],
+      "evidence": [
+        "parts",
+        "worker"
+      ],
+      "detail": "A worker writes bounded parts to the output bucket and verifies the persisted bytes before attempting the metadata transaction.",
+      "fields": [
+        "WritePage",
+        "writePart",
+        "SHA-256"
+      ]
+    },
+    {
+      "id": "source",
+      "label": "Source bucket",
+      "caption": "Paginated listings of object metadata",
+      "shape": "levels",
+      "group": "storage",
+      "rect": [
+        958,
+        538,
+        429,
+        73
+      ],
+      "evidence": [
+        "list",
+        "architecture"
+      ],
+      "detail": "The inventory observes page-by-page object metadata. Listing an actively changing bucket does not provide a single point-in-time snapshot.",
+      "fields": [
+        "key",
+        "size",
+        "ETag",
+        "last modified"
+      ]
+    },
+    {
+      "id": "parts",
+      "label": "Output bucket · parts",
+      "caption": "Verified per-page part objects",
+      "shape": "file",
+      "group": "storage",
+      "rect": [
+        520,
+        538,
+        400,
+        73
+      ],
+      "evidence": [
+        "parts",
+        "checkpoint"
+      ],
+      "detail": "Part objects live in object storage, while etcd tells the merger which parts were committed.",
+      "fields": [
+        "part key",
+        "SHA-256",
+        "object count"
+      ]
+    },
+    {
+      "id": "result",
+      "label": "Output bucket · inventory",
+      "caption": "CSV / JSONL and manifest",
+      "shape": "file",
+      "group": "storage",
+      "rect": [
+        49,
+        538,
+        426,
+        73
+      ],
+      "evidence": [
+        "merge",
+        "publish"
+      ],
+      "detail": "The final inventory and manifest are uploaded under an attempt-specific prefix. The job exposes manifest_key when the fenced finish transition succeeds.",
+      "fields": [
+        "manifest.json",
+        "inventory_key",
+        "manifest_key"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "plan",
+      "from": "api",
+      "to": "planner",
+      "kind": "control",
+      "label": "Validate request and plan shards",
+      "via": []
+    },
+    {
+      "id": "create",
+      "from": "planner",
+      "to": "jobs",
+      "kind": "control",
+      "label": "Stage shards and atomically publish job",
+      "via": []
+    },
+    {
+      "id": "elect",
+      "from": "leader-key",
+      "to": "leader",
+      "kind": "control",
+      "label": "Acquire and verify leadership",
+      "via": [
+        [
+          468,
+          117
+        ],
+        [
+          468,
+          286
+        ]
+      ]
+    },
+    {
+      "id": "reconcile",
+      "from": "leader",
+      "to": "jobs",
+      "kind": "control",
+      "label": "Reconcile active jobs",
+      "via": []
+    },
+    {
+      "id": "lease",
+      "from": "worker",
+      "to": "claim",
+      "kind": "control",
+      "label": "Claim or renew leased shard",
+      "via": [
+        [
+          902,
+          117
+        ],
+        [
+          902,
+          286
+        ]
+      ]
+    },
+    {
+      "id": "scan",
+      "from": "worker",
+      "to": "scanner",
+      "kind": "control",
+      "label": "Run shard scan loop",
+      "via": []
+    },
+    {
+      "id": "list",
+      "from": "scanner",
+      "to": "source",
+      "kind": "data",
+      "label": "List one page from the source bucket",
+      "via": [
+        [
+          1400,
+          199
+        ],
+        [
+          1400,
+          574
+        ]
+      ]
+    },
+    {
+      "id": "page",
+      "from": "scanner",
+      "to": "writer",
+      "kind": "data",
+      "label": "Pass object metadata to the writer",
+      "via": []
+    },
+    {
+      "id": "stage",
+      "from": "writer",
+      "to": "parts",
+      "kind": "storage",
+      "label": "Write and verify page parts",
+      "via": [
+        [
+          909,
+          285
+        ],
+        [
+          909,
+          464
+        ],
+        [
+          720,
+          464
+        ]
+      ]
+    },
+    {
+      "id": "checkpoint",
+      "from": "writer",
+      "to": "checkpoint",
+      "kind": "control",
+      "label": "Commit indexes and next cursor",
+      "via": [
+        [
+          897,
+          286
+        ],
+        [
+          897,
+          377
+        ]
+      ]
+    },
+    {
+      "id": "start-merge",
+      "from": "leader",
+      "to": "merge",
+      "kind": "control",
+      "label": "Start merge when shards complete",
+      "via": []
+    },
+    {
+      "id": "read-index",
+      "from": "checkpoint",
+      "to": "merge",
+      "kind": "control",
+      "label": "Walk committed part indexes",
+      "via": []
+    },
+    {
+      "id": "read-part",
+      "from": "parts",
+      "to": "merge",
+      "kind": "data",
+      "label": "Read and verify the committed part",
+      "via": [
+        [
+          720,
+          456
+        ],
+        [
+          235,
+          456
+        ]
+      ]
+    },
+    {
+      "id": "write-output",
+      "from": "merge",
+      "to": "result",
+      "kind": "storage",
+      "label": "Upload inventory and manifest",
+      "via": [
+        [
+          122,
+          439
+        ],
+        [
+          122,
+          473
+        ]
+      ]
+    },
+    {
+      "id": "publish",
+      "from": "merge",
+      "to": "jobs",
+      "kind": "control",
+      "label": "FinishMerge publishes manifest_key",
+      "via": [
+        [
+          480,
+          376
+        ],
+        [
+          480,
+          199
+        ]
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "id": "submit",
+      "label": "Plan job",
+      "edges": [
+        "plan",
+        "create"
+      ]
+    },
+    {
+      "id": "scan",
+      "label": "Scan & checkpoint",
+      "edges": [
+        "lease",
+        "scan",
+        "list",
+        "page",
+        "stage",
+        "checkpoint"
+      ]
+    },
+    {
+      "id": "merge",
+      "label": "Merge & publish",
+      "edges": [
+        "elect",
+        "reconcile",
+        "start-merge",
+        "read-index",
+        "read-part",
+        "write-output",
+        "publish"
+      ]
+    }
+  ],
+  "contributions": {},
+  "modules": {}
+}

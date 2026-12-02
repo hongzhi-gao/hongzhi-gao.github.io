@@ -23,9 +23,11 @@ test('portfolio links to both source maps and draws a responsive Canvas environm
   await expect(page.getByRole('navigation',{name:'Main navigation'}).getByRole('link',{name:'Object Storage Inventory'}))
     .toHaveAttribute('href','#object-storage-inventory');
   await expect(inventory.getByRole('heading',{name:'Object Storage Inventory'})).toBeVisible();
+  await expect(inventory.getByRole('link',{name:'Explore Object Storage Inventory'}))
+    .toHaveAttribute('href','/projects/object-storage-inventory/');
   await expect(inventory.getByRole('link',{name:'View on GitHub'}))
     .toHaveAttribute('href','https://github.com/hongzhi-gao/object-storage-inventory');
-  expect(await page.locator('.drawing-preview').count()).toBe(2);
+  expect(await page.locator('.drawing-preview').count()).toBe(3);
   const canvas=page.locator('[data-holo-canvas]');
   await expect(canvas).toHaveAttribute('width',/^[1-9]\d*$/);
   const before=await canvas.evaluate(node=>(node as HTMLCanvasElement).toDataURL());
@@ -38,6 +40,21 @@ test('portfolio links to both source maps and draws a responsive Canvas environm
   await magnetic.hover();
   await expect.poll(()=>magnetic.evaluate(node=>(node as HTMLElement).style.getPropertyValue('--magnet-light'))).not.toBe('');
   expect(errors).toEqual([]);
+});
+
+test('Object Storage Inventory has a full-width interactive diagram',async({page})=>{
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.goto('/projects/object-storage-inventory/');
+  await expect(page.getByRole('heading',{name:'Object Storage Inventory'})).toBeVisible();
+  await expect(page.locator('#contribution-panel')).toHaveCount(0);
+  await expect(page.locator('main a[href*="/commit/"], main a[href*="/pull/"]')).toHaveCount(0);
+  await expect(page.getByRole('button',{name:'Contributions',exact:true})).toHaveCount(0);
+  await page.getByRole('button',{name:'Scan & checkpoint',exact:true}).click();
+  await expect(page.locator('[data-edge="checkpoint"]')).toHaveClass(/flowing/);
+  await page.getByRole('button',{name:/CommitPage transaction/}).click();
+  await expect(page.locator('[data-inspector-title]')).toHaveText('CommitPage transaction');
+  await expect(page.locator('[data-inspector-links] a').first()).toHaveAttribute('href',
+    /github\.com\/hongzhi-gao\/object-storage-inventory\/blob\/[a-f0-9]{40}\/internal\/store\/tasks\.go#L/);
 });
 
 test('source maps render verified topology and a real nested TsFile section',async({page})=>{

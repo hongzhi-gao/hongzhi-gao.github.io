@@ -256,3 +256,12 @@
   .diagram-toolbar button { font-size:.69rem; }
   .diagram-actions output { min-width:36px; font-size:.66rem; }
 }
+.architecture-workspace--solo .architecture-main {
+  grid-template-rows: auto minmax(0, 1fr) auto auto;
+}
+.architecture-workspace--solo .contribution-inspector {
+  border-top: 1px solid var(--drawing-line);
+  border-bottom: 0;
+  max-height: min(26vh, 210px);
+  overflow: auto;
+}

@@ -6,6 +6,10 @@ export function validateProject(input: unknown): Project {
   const check = (value: unknown, message: string) => {
     if (!value) throw new Error(`${project.id}: ${message}`);
   };
+  if (project.presentation !== "architecture-only") {
+    check(project.versions.length && project.modules.length && project.scenarios.length,
+      "A project with exhibits requires versions, modules and scenarios");
+  }
   function index<T extends { id: string }>(items: T[]) {
     const indexed = new Map(items.map((item) => [item.id, item]));
     check(indexed.size === items.length, "Duplicate identifiers");
