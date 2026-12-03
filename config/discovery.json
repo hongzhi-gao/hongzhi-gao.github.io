@@ -2,19 +2,89 @@
   "version": 1,
   "repositories": {
     "apache/iotdb": {
-      "head": "585d88d72ed217846eee813986ca76a772d53a82",
-      "scannedAt": "2026-12-01T19:37:59.509Z"
+      "head": "c2ed594d84a2db0c82984f4440dfebd047c4e53b",
+      "scannedAt": "2026-12-03T00:45:57.987Z"
     },
     "apache/tsfile": {
-      "head": "f7a60f1972279da84416cd998523b7837a83e504",
-      "scannedAt": "2026-12-01T19:37:59.509Z"
+      "head": "42f03c68aafb92e392b5bd9daf866c40b94c934b",
+      "scannedAt": "2026-12-03T00:45:57.987Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "c4c125986442e48a4719d9c0cc062e77e018dd38",
-      "scannedAt": "2026-12-01T19:37:59.509Z"
+      "head": "b1092393761008e57985660bc202ee4f01edd161",
+      "scannedAt": "2026-12-03T00:45:57.987Z"
     }
   },
   "records": [
+    {
+      "key": "apache/iotdb:review:6148439819",
+      "repo": "apache/iotdb",
+      "title": "Sync Python SDK source",
+      "date": "2026-12-02T09:51:40Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19477#pullrequestreview-6148439819",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:review:6148439732",
+      "repo": "apache/iotdb",
+      "title": "Sync Python SDK source",
+      "date": "2026-12-02T09:51:39Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19477#pullrequestreview-6148439732",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:review:6148439755",
+      "repo": "apache/iotdb",
+      "title": "Sync Python SDK source",
+      "date": "2026-12-02T09:51:39Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19477#pullrequestreview-6148439755",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:review:6148439757",
+      "repo": "apache/iotdb",
+      "title": "Sync Python SDK source",
+      "date": "2026-12-02T09:51:39Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19477#pullrequestreview-6148439757",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:review:6148437919",
+      "repo": "apache/iotdb",
+      "title": "Sync Python SDK source",
+      "date": "2026-12-02T09:51:32Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19477#pullrequestreview-6148437919",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:review:6147386159",
+      "repo": "apache/iotdb",
+      "title": "Support log payload compression in IoTConsensus V1",
+      "date": "2026-12-02T08:47:12Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19244#pullrequestreview-6147386159",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:review:6147384153",
+      "repo": "apache/iotdb",
+      "title": "Support log payload compression in IoTConsensus V1",
+      "date": "2026-12-02T08:47:02Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19244#pullrequestreview-6147384153",
+      "module": null
+    },
     {
       "key": "apache/iotdb:pull:19477",
       "repo": "apache/iotdb",
@@ -2057,6 +2127,18 @@
       ]
     },
     {
+      "id": "apache/iotdb:c2ed594d84a2db0c82984f4440dfebd047c4e53b",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "585d88d72ed217846eee813986ca76a772d53a82",
+      "head": "c2ed594d84a2db0c82984f4440dfebd047c4e53b",
+      "kind": "architecture",
+      "paths": [
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/performer/impl/ReadChunkCompactionPerformer.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/utils/executor/readchunk/AlignedSeriesCompactionExecutor.java"
+      ]
+    },
+    {
       "id": "apache/iotdb:dd4a247e5e57ad7eb8a9bdc244793207744da552",
       "project": "iotdb-tsfile",
       "repo": "apache/iotdb",
@@ -2117,6 +2199,22 @@
         "java/tsfile/src/main/java/org/apache/tsfile/utils/ReadWriteIOUtils.java",
         "java/tsfile/src/main/java/org/apache/tsfile/utils/TimeDuration.java",
         "java/tsfile/src/main/java/org/apache/tsfile/write/record/Tablet.java"
+      ]
+    },
+    {
+      "id": "apache/tsfile:42f03c68aafb92e392b5bd9daf866c40b94c934b",
+      "project": "iotdb-tsfile",
+      "repo": "apache/tsfile",
+      "base": "f7a60f1972279da84416cd998523b7837a83e504",
+      "head": "42f03c68aafb92e392b5bd9daf866c40b94c934b",
+      "kind": "architecture",
+      "paths": [
+        "cpp/src/common/schema.h",
+        "cpp/src/file/restorable_tsfile_io_writer.cc",
+        "cpp/src/file/restorable_tsfile_io_writer.h",
+        "cpp/src/writer/chunk_writer.cc",
+        "cpp/src/writer/chunk_writer.h",
+        "cpp/src/writer/tsfile_writer.cc"
       ]
     },
     {
@@ -2238,6 +2336,56 @@
         "mooncake-transfer-engine/src/transport/kunpeng_transport/urma/urma_endpoint.cpp",
         "mooncake-transfer-engine/src/transport/rdma_transport/rdma_endpoint.cpp",
         "mooncake-transfer-engine/src/transport/rdma_transport/worker_pool.cpp"
+      ]
+    },
+    {
+      "id": "kvcache-ai/Mooncake:b1092393761008e57985660bc202ee4f01edd161",
+      "project": "mooncake-store",
+      "repo": "kvcache-ai/Mooncake",
+      "base": "c4c125986442e48a4719d9c0cc062e77e018dd38",
+      "head": "b1092393761008e57985660bc202ee4f01edd161",
+      "kind": "high-risk",
+      "paths": [
+        "mooncake-store/include/allocator.h",
+        "mooncake-store/include/common/transparent_string_hash.h",
+        "mooncake-store/include/count_min_sketch.h",
+        "mooncake-store/include/dynamic_replication_controller.h",
+        "mooncake-store/include/eviction/observer.h",
+        "mooncake-store/include/eviction/policy.h",
+        "mooncake-store/include/ha/orphaned_segments.h",
+        "mooncake-store/include/master_client.h",
+        "mooncake-store/include/master_config.h",
+        "mooncake-store/include/master_service.h",
+        "mooncake-store/include/metadata/namespace.h",
+        "mooncake-store/include/metadata/object_route.h",
+        "mooncake-store/include/metadata/object_view.h",
+        "mooncake-store/include/object_metadata.h",
+        "mooncake-store/include/object_runtime_state.h",
+        "mooncake-store/include/real_client.h",
+        "mooncake-store/include/replica.h",
+        "mooncake-store/include/rpc_service.h",
+        "mooncake-store/include/segment.h",
+        "mooncake-store/include/weight_residency_planner.h",
+        "mooncake-store/include/weight_store_backend.h",
+        "mooncake-store/include/weight_store_manager.h",
+        "mooncake-store/src/CMakeLists.txt",
+        "mooncake-store/src/allocator.cpp",
+        "mooncake-store/src/dynamic_replication_controller.cpp",
+        "mooncake-store/src/eviction/evictor.cpp",
+        "mooncake-store/src/master.cpp",
+        "mooncake-store/src/master_client.cpp",
+        "mooncake-store/src/master_service.cpp",
+        "mooncake-store/src/master_store_backend.cpp",
+        "mooncake-store/src/real_client.cpp",
+        "mooncake-store/src/rpc_service.cpp",
+        "mooncake-store/src/segment.cpp",
+        "mooncake-store/src/weight_metadata_store.cpp",
+        "mooncake-store/src/weight_residency_planner.cpp",
+        "mooncake-store/src/weight_store_manager.cpp",
+        "mooncake-transfer-engine/include/multi_transport.h",
+        "mooncake-transfer-engine/include/transfer_engine_impl.h",
+        "mooncake-transfer-engine/include/transfer_metadata.h",
+        "mooncake-transfer-engine/include/transfer_metadata_plugin.h"
       ]
     },
     {
