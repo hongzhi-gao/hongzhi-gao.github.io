@@ -2,19 +2,39 @@
   "version": 1,
   "repositories": {
     "apache/iotdb": {
-      "head": "c2ed594d84a2db0c82984f4440dfebd047c4e53b",
-      "scannedAt": "2026-12-03T00:45:57.987Z"
+      "head": "fba8ff77389ce7ae44ddc641a67e3720e6bdd550",
+      "scannedAt": "2026-12-04T03:22:40.746Z"
     },
     "apache/tsfile": {
-      "head": "42f03c68aafb92e392b5bd9daf866c40b94c934b",
-      "scannedAt": "2026-12-03T00:45:57.987Z"
+      "head": "42168eae9e34ff479f2ab7bc762921b1d8a979e9",
+      "scannedAt": "2026-12-04T03:22:40.746Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "b1092393761008e57985660bc202ee4f01edd161",
-      "scannedAt": "2026-12-03T00:45:57.987Z"
+      "head": "30ebcede3fbcf3775407f2f349fff987cb566e9d",
+      "scannedAt": "2026-12-04T03:22:40.746Z"
     }
   },
   "records": [
+    {
+      "key": "apache/iotdb:commit:025b2db3cbfa81733c85399fce9d4c207407dcc1",
+      "repo": "apache/iotdb",
+      "title": "Expose the number of distinct resident MemTable series per DataRegion (#19382)",
+      "date": "2026-12-03T11:01:48Z",
+      "status": "committed",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/commit/025b2db3cbfa81733c85399fce9d4c207407dcc1",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:commit:5fc2a91a212fd4b4873ec80f36938314044ad1c8",
+      "repo": "apache/iotdb",
+      "title": "Support log payload compression in IoTConsensus V1 (#19244)",
+      "date": "2026-12-03T01:56:08Z",
+      "status": "committed",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/commit/5fc2a91a212fd4b4873ec80f36938314044ad1c8",
+      "module": null
+    },
     {
       "key": "apache/iotdb:review:6148439819",
       "repo": "apache/iotdb",
@@ -210,7 +230,7 @@
       "repo": "apache/iotdb",
       "title": "Expose the number of distinct resident MemTable series per DataRegion",
       "date": "2026-11-24T07:14:39Z",
-      "status": "open",
+      "status": "merged",
       "role": "author",
       "url": "https://github.com/apache/iotdb/pull/19382",
       "module": "storage-engine"
@@ -570,7 +590,7 @@
       "repo": "apache/iotdb",
       "title": "Support log payload compression in IoTConsensus V1",
       "date": "2026-11-12T08:58:55Z",
-      "status": "open",
+      "status": "merged",
       "role": "author",
       "url": "https://github.com/apache/iotdb/pull/19244",
       "module": "iotconsensus-v1"
@@ -2096,6 +2116,45 @@
       ]
     },
     {
+      "id": "apache/iotdb:19244",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "c2ed594d84a2db0c82984f4440dfebd047c4e53b",
+      "head": "5fc2a91a212fd4b4873ec80f36938314044ad1c8",
+      "number": 19244,
+      "kind": "high-risk",
+      "paths": [
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/IoTConsensusServerMetrics.java",
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/client/DispatchLogHandler.java",
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/logdispatcher/IoTConsensusMemoryManager.java",
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/logdispatcher/LogCompression.java",
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/logdispatcher/LogDispatcher.java",
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/logdispatcher/LogDispatcherThreadMetrics.java",
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/service/IoTConsensusRPCServiceProcessor.java"
+      ]
+    },
+    {
+      "id": "apache/iotdb:19382",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "617a7a06efd08ed16b6186370fac73046d733e40",
+      "head": "025b2db3cbfa81733c85399fce9d4c207407dcc1",
+      "number": 19382,
+      "kind": "architecture",
+      "paths": [
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/DataRegion.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/DataRegionMetrics.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/AbstractMemTable.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/AlignedWritableMemChunkGroup.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/IWritableMemChunkGroup.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/PrimitiveMemTable.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/ResidentSeriesCounter.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/TsFileProcessor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/WritableMemChunkGroup.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/rescon/memory/MemTableManager.java"
+      ]
+    },
+    {
       "id": "apache/iotdb:585d88d72ed217846eee813986ca76a772d53a82",
       "project": "iotdb-tsfile",
       "repo": "apache/iotdb",
@@ -2152,6 +2211,34 @@
       ]
     },
     {
+      "id": "apache/iotdb:fba8ff77389ce7ae44ddc641a67e3720e6bdd550",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "c2ed594d84a2db0c82984f4440dfebd047c4e53b",
+      "head": "fba8ff77389ce7ae44ddc641a67e3720e6bdd550",
+      "kind": "high-risk",
+      "paths": [
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/IoTConsensusServerMetrics.java",
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/client/DispatchLogHandler.java",
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/logdispatcher/IoTConsensusMemoryManager.java",
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/logdispatcher/LogCompression.java",
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/logdispatcher/LogDispatcher.java",
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/logdispatcher/LogDispatcherThreadMetrics.java",
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/service/IoTConsensusRPCServiceProcessor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/buffer/TimeSeriesMetadataCache.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/DataRegion.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/DataRegionMetrics.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/AbstractMemTable.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/AlignedWritableMemChunkGroup.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/IWritableMemChunkGroup.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/PrimitiveMemTable.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/ResidentSeriesCounter.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/TsFileProcessor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/WritableMemChunkGroup.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/rescon/memory/MemTableManager.java"
+      ]
+    },
+    {
       "id": "apache/tsfile:37e0d0601d51595e7545da1d8830b44d6ef9976b",
       "project": "iotdb-tsfile",
       "repo": "apache/tsfile",
@@ -2199,6 +2286,17 @@
         "java/tsfile/src/main/java/org/apache/tsfile/utils/ReadWriteIOUtils.java",
         "java/tsfile/src/main/java/org/apache/tsfile/utils/TimeDuration.java",
         "java/tsfile/src/main/java/org/apache/tsfile/write/record/Tablet.java"
+      ]
+    },
+    {
+      "id": "apache/tsfile:42168eae9e34ff479f2ab7bc762921b1d8a979e9",
+      "project": "iotdb-tsfile",
+      "repo": "apache/tsfile",
+      "base": "42f03c68aafb92e392b5bd9daf866c40b94c934b",
+      "head": "42168eae9e34ff479f2ab7bc762921b1d8a979e9",
+      "kind": "architecture",
+      "paths": [
+        "java/tsfile/src/main/java/org/apache/tsfile/utils/BloomFilter.java"
       ]
     },
     {
@@ -2259,6 +2357,51 @@
         "cpp/src/writer/tsfile_writer.cc",
         "java/tsfile/src/main/java/org/apache/tsfile/utils/BloomFilter.java",
         "java/tsfile/src/main/java/org/apache/tsfile/utils/Murmur128Hash.java"
+      ]
+    },
+    {
+      "id": "kvcache-ai/Mooncake:30ebcede3fbcf3775407f2f349fff987cb566e9d",
+      "project": "mooncake-store",
+      "repo": "kvcache-ai/Mooncake",
+      "base": "b1092393761008e57985660bc202ee4f01edd161",
+      "head": "30ebcede3fbcf3775407f2f349fff987cb566e9d",
+      "kind": "high-risk",
+      "paths": [
+        "mooncake-store/benchmarks/test_master_trace_tools.py",
+        "mooncake-store/benchmarks/tools/run_suite.py",
+        "mooncake-store/include/allocator.h",
+        "mooncake-store/include/client_buffer.h",
+        "mooncake-store/include/client_service.h",
+        "mooncake-store/include/common/heap_optional.h",
+        "mooncake-store/include/config/shared_nvme_kv_config.h",
+        "mooncake-store/include/master_client.h",
+        "mooncake-store/include/master_service.h",
+        "mooncake-store/include/nvme_kv/object_store.h",
+        "mooncake-store/include/object_metadata.h",
+        "mooncake-store/include/object_runtime_state.h",
+        "mooncake-store/include/replica.h",
+        "mooncake-store/include/replica_selection.h",
+        "mooncake-store/include/rpc_service.h",
+        "mooncake-store/include/rpc_types.h",
+        "mooncake-store/include/shared_nvme_kv_backend.h",
+        "mooncake-store/include/shared_nvme_kv_id_allocator.h",
+        "mooncake-store/src/CMakeLists.txt",
+        "mooncake-store/src/client_buffer.cpp",
+        "mooncake-store/src/client_service.cpp",
+        "mooncake-store/src/config/shared_nvme_kv_config.cpp",
+        "mooncake-store/src/eviction/offloading_reclaimer.cpp",
+        "mooncake-store/src/master_client.cpp",
+        "mooncake-store/src/master_service.cpp",
+        "mooncake-store/src/nvme_kv/object_store.cpp",
+        "mooncake-store/src/real_client.cpp",
+        "mooncake-store/src/rpc_service.cpp",
+        "mooncake-store/src/shared_nvme_kv_backend.cpp",
+        "mooncake-store/src/shared_nvme_kv_id_allocator.cpp",
+        "mooncake-transfer-engine/include/transport/nvlink_transport/nvlink_transport.h",
+        "mooncake-transfer-engine/include/transport/transport.h",
+        "mooncake-transfer-engine/src/transport/ascend_transport/ascend_direct_transport/ascend_direct_transport.cpp",
+        "mooncake-transfer-engine/src/transport/nvlink_transport/nvlink_transport.cpp",
+        "mooncake-transfer-engine/tent/src/python/pybind.cpp"
       ]
     },
     {
