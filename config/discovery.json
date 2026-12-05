@@ -2,19 +2,39 @@
   "version": 1,
   "repositories": {
     "apache/iotdb": {
-      "head": "fba8ff77389ce7ae44ddc641a67e3720e6bdd550",
-      "scannedAt": "2026-12-04T03:22:40.746Z"
+      "head": "48336684281624f98295a1b186cdff902b7d2e69",
+      "scannedAt": "2026-12-05T10:57:22.673Z"
     },
     "apache/tsfile": {
       "head": "42168eae9e34ff479f2ab7bc762921b1d8a979e9",
-      "scannedAt": "2026-12-04T03:22:40.746Z"
+      "scannedAt": "2026-12-05T10:57:22.673Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "30ebcede3fbcf3775407f2f349fff987cb566e9d",
-      "scannedAt": "2026-12-04T03:22:40.746Z"
+      "head": "2e4f2c8fbf63d78d2f9594e59e4504b3d5f488af",
+      "scannedAt": "2026-12-05T10:57:22.673Z"
     }
   },
   "records": [
+    {
+      "key": "apache/tsfile:review:6187102571",
+      "repo": "apache/tsfile",
+      "title": "Add flush page-data accounting and value buffer capacity",
+      "date": "2026-12-04T10:09:52Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1189#pullrequestreview-6187102571",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:commit:43dc0742e48ed1ec1f3834d3d75e0cfc8aa69699",
+      "repo": "apache/iotdb",
+      "title": "Add staged test insertion APIs for Java tree and table sessions (#19308)",
+      "date": "2026-12-04T07:01:07Z",
+      "status": "committed",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/commit/43dc0742e48ed1ec1f3834d3d75e0cfc8aa69699",
+      "module": null
+    },
     {
       "key": "apache/iotdb:commit:025b2db3cbfa81733c85399fce9d4c207407dcc1",
       "repo": "apache/iotdb",
@@ -330,7 +350,7 @@
       "repo": "apache/iotdb",
       "title": "Add staged test insertion APIs for Java tree and table sessions",
       "date": "2026-11-18T04:00:02Z",
-      "status": "open",
+      "status": "merged",
       "role": "author",
       "url": "https://github.com/apache/iotdb/pull/19308",
       "module": null
@@ -2357,6 +2377,45 @@
         "cpp/src/writer/tsfile_writer.cc",
         "java/tsfile/src/main/java/org/apache/tsfile/utils/BloomFilter.java",
         "java/tsfile/src/main/java/org/apache/tsfile/utils/Murmur128Hash.java"
+      ]
+    },
+    {
+      "id": "kvcache-ai/Mooncake:2e4f2c8fbf63d78d2f9594e59e4504b3d5f488af",
+      "project": "mooncake-store",
+      "repo": "kvcache-ai/Mooncake",
+      "base": "30ebcede3fbcf3775407f2f349fff987cb566e9d",
+      "head": "2e4f2c8fbf63d78d2f9594e59e4504b3d5f488af",
+      "kind": "high-risk",
+      "paths": [
+        "mooncake-store/conf/master.yaml",
+        "mooncake-store/include/eviction/policy.h",
+        "mooncake-store/include/ha/common/redis/redis_cluster_client.h",
+        "mooncake-store/include/ha/ha_types.h",
+        "mooncake-store/include/ha/kv/redis_ha_kv_backend.h",
+        "mooncake-store/include/ha/kv/redis_write_ack.h",
+        "mooncake-store/include/ha/leadership/backends/redis/redis_leader_coordinator.h",
+        "mooncake-store/include/ha/oplog/ordered_oplog_writer.h",
+        "mooncake-store/include/ha_metric_manager.h",
+        "mooncake-store/include/kv_cache_kind.h",
+        "mooncake-store/include/master_config.h",
+        "mooncake-store/include/master_service.h",
+        "mooncake-store/include/metadata_store.h",
+        "mooncake-store/include/object_metadata.h",
+        "mooncake-store/include/replica.h",
+        "mooncake-store/include/storage/distributed/immutable_bucket_allocator.h",
+        "mooncake-store/src/client_service.cpp",
+        "mooncake-store/src/config/redis_connection_config.cpp",
+        "mooncake-store/src/config/redis_connection_config.h",
+        "mooncake-store/src/ha/common/redis/redis_cluster_client.cpp",
+        "mooncake-store/src/ha/kv/ha_kv_backend_factory.cpp",
+        "mooncake-store/src/ha/kv/redis_ha_kv_backend.cpp",
+        "mooncake-store/src/ha/leadership/backends/redis/redis_leader_coordinator.cpp",
+        "mooncake-store/src/ha/leadership/master_service_supervisor.cpp",
+        "mooncake-store/src/ha/oplog/ordered_oplog_writer.cpp",
+        "mooncake-store/src/ha_metric_manager.cpp",
+        "mooncake-store/src/master.cpp",
+        "mooncake-store/src/master_service.cpp",
+        "mooncake-store/src/storage/distributed/immutable_bucket_allocator.cpp"
       ]
     },
     {
