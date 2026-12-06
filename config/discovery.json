@@ -2,16 +2,16 @@
   "version": 1,
   "repositories": {
     "apache/iotdb": {
-      "head": "48336684281624f98295a1b186cdff902b7d2e69",
-      "scannedAt": "2026-12-05T10:57:22.673Z"
+      "head": "0dca7d61a1b45f384577d350a8d4f18924e3cd5e",
+      "scannedAt": "2026-12-06T10:38:11.838Z"
     },
     "apache/tsfile": {
-      "head": "42168eae9e34ff479f2ab7bc762921b1d8a979e9",
-      "scannedAt": "2026-12-05T10:57:22.673Z"
+      "head": "7ca87e8df0885b26369f896858a21aa07c081d11",
+      "scannedAt": "2026-12-06T10:38:11.838Z"
     },
     "kvcache-ai/Mooncake": {
       "head": "2e4f2c8fbf63d78d2f9594e59e4504b3d5f488af",
-      "scannedAt": "2026-12-05T10:57:22.673Z"
+      "scannedAt": "2026-12-06T10:38:11.838Z"
     }
   },
   "records": [
@@ -1968,6 +1968,22 @@
   ],
   "pending": [
     {
+      "id": "apache/iotdb:0dca7d61a1b45f384577d350a8d4f18924e3cd5e",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "48336684281624f98295a1b186cdff902b7d2e69",
+      "head": "0dca7d61a1b45f384577d350a8d4f18924e3cd5e",
+      "kind": "architecture",
+      "paths": [
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/DataRegion.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/HashLastFlushTimeMap.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/ILastFlushTimeMap.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/PartitionLastFlushTime.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/rescon/memory/TimePartitionInfo.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/rescon/memory/TimePartitionManager.java"
+      ]
+    },
+    {
       "id": "apache/iotdb:18682",
       "project": "iotdb-tsfile",
       "repo": "apache/iotdb",
@@ -2333,6 +2349,56 @@
         "cpp/src/writer/chunk_writer.cc",
         "cpp/src/writer/chunk_writer.h",
         "cpp/src/writer/tsfile_writer.cc"
+      ]
+    },
+    {
+      "id": "apache/tsfile:7ca87e8df0885b26369f896858a21aa07c081d11",
+      "project": "iotdb-tsfile",
+      "repo": "apache/tsfile",
+      "base": "42168eae9e34ff479f2ab7bc762921b1d8a979e9",
+      "head": "7ca87e8df0885b26369f896858a21aa07c081d11",
+      "kind": "high-risk",
+      "paths": [
+        "cpp/src/common/db_common.h",
+        "cpp/src/common/device_id.cc",
+        "cpp/src/common/tag_order.h",
+        "cpp/src/cwrapper/tsfile_cwrapper.cc",
+        "cpp/src/encoding/double_sprintz_decoder.h",
+        "cpp/src/encoding/float_sprintz_decoder.h",
+        "cpp/src/encoding/int32_sprintz_decoder.h",
+        "cpp/src/encoding/int64_sprintz_decoder.h",
+        "cpp/src/encoding/sprintz_decoder.h",
+        "cpp/src/file/tsfile_io_reader.cc",
+        "cpp/src/file/tsfile_io_reader.h",
+        "cpp/src/reader/aligned_chunk_reader.cc",
+        "cpp/src/reader/aligned_chunk_reader.h",
+        "cpp/src/reader/block/device_ordered_tsblock_reader.cc",
+        "cpp/src/reader/block/device_ordered_tsblock_reader.h",
+        "cpp/src/reader/block/prepared_series_tsblock_reader.cc",
+        "cpp/src/reader/block/prepared_series_tsblock_reader.h",
+        "cpp/src/reader/block/single_device_tsblock_reader.cc",
+        "cpp/src/reader/block/single_device_tsblock_reader.h",
+        "cpp/src/reader/column_mapping.h",
+        "cpp/src/reader/device_meta_iterator.cc",
+        "cpp/src/reader/device_meta_iterator.h",
+        "cpp/src/reader/expression.cc",
+        "cpp/src/reader/expression.h",
+        "cpp/src/reader/filter/aligned_field_filter.cc",
+        "cpp/src/reader/filter/aligned_field_filter.h",
+        "cpp/src/reader/filter/bind_expression.cc",
+        "cpp/src/reader/filter/bind_expression.h",
+        "cpp/src/reader/filter/field_filter.cc",
+        "cpp/src/reader/filter/field_filter.h",
+        "cpp/src/reader/filter/filter.h",
+        "cpp/src/reader/filter/table_field_filter.cc",
+        "cpp/src/reader/filter/table_field_filter.h",
+        "cpp/src/reader/filter/tag_filter.cc",
+        "cpp/src/reader/filter/tag_filter.h",
+        "cpp/src/reader/filter/time_filter.h",
+        "cpp/src/reader/imeta_data_querier.h",
+        "cpp/src/reader/meta_data_querier.cc",
+        "cpp/src/reader/meta_data_querier.h",
+        "cpp/src/reader/table_query_executor.cc"
       ]
     },
     {
