@@ -2,19 +2,39 @@
   "version": 1,
   "repositories": {
     "apache/iotdb": {
-      "head": "0dca7d61a1b45f384577d350a8d4f18924e3cd5e",
-      "scannedAt": "2026-12-06T10:38:11.838Z"
+      "head": "673a32d4847d5cbe9a685851214067825eeb913f",
+      "scannedAt": "2026-12-07T11:50:08.949Z"
     },
     "apache/tsfile": {
-      "head": "7ca87e8df0885b26369f896858a21aa07c081d11",
-      "scannedAt": "2026-12-06T10:38:11.838Z"
+      "head": "aff0c3700a600a6b7aa46db0aa38c168ebc150ef",
+      "scannedAt": "2026-12-07T11:50:08.949Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "2e4f2c8fbf63d78d2f9594e59e4504b3d5f488af",
-      "scannedAt": "2026-12-06T10:38:11.838Z"
+      "head": "888fc1d09ac67f9aaa2d6690c3654a19b1dfd7df",
+      "scannedAt": "2026-12-07T11:50:08.949Z"
     }
   },
   "records": [
+    {
+      "key": "apache/iotdb:commit:2b3af13d3bbe4a175ba2d83b86a5f92de2ec9d93",
+      "repo": "apache/iotdb",
+      "title": "Stabilize Maven startup in Windows C++ CI",
+      "date": "2026-12-07T07:56:08Z",
+      "status": "committed",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/commit/2b3af13d3bbe4a175ba2d83b86a5f92de2ec9d93",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:pull:19562",
+      "repo": "apache/iotdb",
+      "title": "Stabilize Maven startup in Windows C++ CI",
+      "date": "2026-12-07T06:50:21Z",
+      "status": "merged",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/pull/19562",
+      "module": null
+    },
     {
       "key": "apache/tsfile:review:6187102571",
       "repo": "apache/tsfile",
@@ -2205,6 +2225,20 @@
       ]
     },
     {
+      "id": "apache/iotdb:673a32d4847d5cbe9a685851214067825eeb913f",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "0dca7d61a1b45f384577d350a8d4f18924e3cd5e",
+      "head": "673a32d4847d5cbe9a685851214067825eeb913f",
+      "kind": "architecture",
+      "paths": [
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/DataRegion.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/load/LoadTsFileManager.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/load/splitter/TsFileSplitter.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/load/util/LoadProgressLog.java"
+      ]
+    },
+    {
       "id": "apache/iotdb:96a0c6d39093b629e3478b39ba58c398c0797358",
       "project": "iotdb-tsfile",
       "repo": "apache/iotdb",
@@ -2416,6 +2450,56 @@
       ]
     },
     {
+      "id": "apache/tsfile:aff0c3700a600a6b7aa46db0aa38c168ebc150ef",
+      "project": "iotdb-tsfile",
+      "repo": "apache/tsfile",
+      "base": "7ca87e8df0885b26369f896858a21aa07c081d11",
+      "head": "aff0c3700a600a6b7aa46db0aa38c168ebc150ef",
+      "kind": "architecture",
+      "paths": [
+        "cpp/src/common/allocator/byte_stream.h",
+        "cpp/src/common/schema.h",
+        "cpp/src/common/tag_order.h",
+        "cpp/src/encoding/camel_decoder.h",
+        "cpp/src/encoding/camel_encoder.h",
+        "cpp/src/encoding/double_sprintz_decoder.h",
+        "cpp/src/encoding/double_sprintz_encoder.h",
+        "cpp/src/encoding/encode_utils.h",
+        "cpp/src/encoding/encoder_factory.h",
+        "cpp/src/encoding/float_rle_decoder.h",
+        "cpp/src/encoding/float_rle_encoder.h",
+        "cpp/src/encoding/float_sprintz_decoder.h",
+        "cpp/src/encoding/float_sprintz_encoder.h",
+        "cpp/src/encoding/rlbe_encoder.h",
+        "cpp/src/encoding/ts2diff_decoder.h",
+        "cpp/src/encoding/ts2diff_encoder.h",
+        "cpp/src/encoding/ts2diff_wire_format.h",
+        "cpp/src/utils/unicode.h",
+        "cpp/src/writer/chunk_writer.cc",
+        "cpp/src/writer/chunk_writer.h",
+        "cpp/src/writer/page_writer.cc",
+        "cpp/src/writer/page_writer.h",
+        "cpp/src/writer/tsfile_writer.cc",
+        "cpp/src/writer/value_chunk_writer.cc",
+        "cpp/src/writer/value_chunk_writer.h",
+        "cpp/src/writer/value_page_writer.cc",
+        "cpp/src/writer/value_page_writer.h",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/decoder/DoubleSprintzDecoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/decoder/FloatSprintzDecoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/decoder/IntSprintzDecoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/decoder/LongSprintzDecoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/decoder/SprintzDecoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/encoder/DoubleSprintzEncoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/encoder/FloatSprintzEncoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/encoder/IntSprintzEncoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/encoder/LongSprintzEncoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/encoder/SprintzEncoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/read/query/dataset/TableResultSet.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/write/chunk/AlignedChunkWriterImpl.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/write/chunk/ChunkWriterImpl.java"
+      ]
+    },
+    {
       "id": "apache/tsfile:f7a60f1972279da84416cd998523b7837a83e504",
       "project": "iotdb-tsfile",
       "repo": "apache/tsfile",
@@ -2577,6 +2661,47 @@
         "mooncake-store/src/master_client.cpp",
         "mooncake-store/src/master_service.cpp",
         "mooncake-store/src/rpc_service.cpp"
+      ]
+    },
+    {
+      "id": "kvcache-ai/Mooncake:888fc1d09ac67f9aaa2d6690c3654a19b1dfd7df",
+      "project": "mooncake-store",
+      "repo": "kvcache-ai/Mooncake",
+      "base": "2e4f2c8fbf63d78d2f9594e59e4504b3d5f488af",
+      "head": "888fc1d09ac67f9aaa2d6690c3654a19b1dfd7df",
+      "kind": "high-risk",
+      "paths": [
+        "mooncake-store/include/aligned_client_buffer.h",
+        "mooncake-store/include/eviction/evictor.h",
+        "mooncake-store/include/eviction/report.h",
+        "mooncake-store/include/master_service.h",
+        "mooncake-store/include/metadata/eviction_index.h",
+        "mooncake-store/include/metadata/lease_eviction_index.h",
+        "mooncake-store/include/metadata/object_state.h",
+        "mooncake-store/include/promotion_candidate_tracker.h",
+        "mooncake-store/include/storage/distributed/distributed_storage_backend.h",
+        "mooncake-store/include/storage/distributed/fs_adapter.h",
+        "mooncake-store/include/storage_backend.h",
+        "mooncake-store/include/task_manager.h",
+        "mooncake-store/src/aligned_client_buffer.cpp",
+        "mooncake-store/src/config/file_storage_config.cpp",
+        "mooncake-store/src/dynamic_replication_controller.cpp",
+        "mooncake-store/src/eviction/evictor.cpp",
+        "mooncake-store/src/eviction/offloading_reclaimer.cpp",
+        "mooncake-store/src/file_storage.cpp",
+        "mooncake-store/src/master_service.cpp",
+        "mooncake-store/src/metadata/lease_eviction_index.cpp",
+        "mooncake-store/src/promotion_candidate_tracker.cpp",
+        "mooncake-store/src/storage/distributed/distributed_storage_backend.cpp",
+        "mooncake-store/src/storage_backend.cpp",
+        "mooncake-store/src/task_manager.cpp",
+        "mooncake-transfer-engine/include/config.h",
+        "mooncake-transfer-engine/include/transport/ascend_transport/ascend_direct_transport/ascend_direct_transport.h",
+        "mooncake-transfer-engine/include/transport/nvlink_transport/nvlink_host_numa_allocation.h",
+        "mooncake-transfer-engine/src/config.cpp",
+        "mooncake-transfer-engine/src/transfer_engine_impl.cpp",
+        "mooncake-transfer-engine/src/transport/ascend_transport/ascend_direct_transport/ascend_direct_transport.cpp",
+        "mooncake-transfer-engine/src/transport/nvlink_transport/nvlink_host_numa_allocation.cpp"
       ]
     },
     {
