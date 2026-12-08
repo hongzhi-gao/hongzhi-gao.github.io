@@ -2,16 +2,16 @@
   "version": 1,
   "repositories": {
     "apache/iotdb": {
-      "head": "673a32d4847d5cbe9a685851214067825eeb913f",
-      "scannedAt": "2026-12-07T11:50:08.949Z"
+      "head": "432a999b0587a2256afc0b342a807a46bf07f406",
+      "scannedAt": "2026-12-08T13:29:00.379Z"
     },
     "apache/tsfile": {
-      "head": "aff0c3700a600a6b7aa46db0aa38c168ebc150ef",
-      "scannedAt": "2026-12-07T11:50:08.949Z"
+      "head": "dfcfeaf26f90ae0a0d84d2cb0f2a1215cbce49cf",
+      "scannedAt": "2026-12-08T13:29:00.379Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "888fc1d09ac67f9aaa2d6690c3654a19b1dfd7df",
-      "scannedAt": "2026-12-07T11:50:08.949Z"
+      "head": "90368daacca4e411094949c22b292683acb5bbc0",
+      "scannedAt": "2026-12-08T13:29:00.379Z"
     }
   },
   "records": [
@@ -2211,6 +2211,20 @@
       ]
     },
     {
+      "id": "apache/iotdb:432a999b0587a2256afc0b342a807a46bf07f406",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "673a32d4847d5cbe9a685851214067825eeb913f",
+      "head": "432a999b0587a2256afc0b342a807a46bf07f406",
+      "kind": "architecture",
+      "paths": [
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/flush/MemTableFlushTask.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/AbstractMemTable.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/AlignedWritableMemChunk.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/AlignedWritableMemChunkGroup.java"
+      ]
+    },
+    {
       "id": "apache/iotdb:585d88d72ed217846eee813986ca76a772d53a82",
       "project": "iotdb-tsfile",
       "repo": "apache/iotdb",
@@ -2500,6 +2514,30 @@
       ]
     },
     {
+      "id": "apache/tsfile:dfcfeaf26f90ae0a0d84d2cb0f2a1215cbce49cf",
+      "project": "iotdb-tsfile",
+      "repo": "apache/tsfile",
+      "base": "aff0c3700a600a6b7aa46db0aa38c168ebc150ef",
+      "head": "dfcfeaf26f90ae0a0d84d2cb0f2a1215cbce49cf",
+      "kind": "architecture",
+      "paths": [
+        "cpp/src/common/allocator/byte_stream.h",
+        "cpp/src/common/tsfile_common.h",
+        "cpp/src/cwrapper/CMakeLists.txt",
+        "cpp/src/cwrapper/tsfile_cwrapper.cc",
+        "cpp/src/cwrapper/tsfile_cwrapper.h",
+        "cpp/src/cwrapper/tsfile_cwrapper_expression.cc",
+        "cpp/src/file/restorable_tsfile_io_writer.cc",
+        "cpp/src/file/tsfile_io_reader.cc",
+        "cpp/src/reader/aligned_chunk_reader.cc",
+        "cpp/src/reader/chunk_reader.cc",
+        "cpp/src/reader/expression.cc",
+        "cpp/src/reader/expression.h",
+        "cpp/src/reader/filter/bind_expression.cc",
+        "cpp/src/reader/read_chunk_header.h"
+      ]
+    },
+    {
       "id": "apache/tsfile:f7a60f1972279da84416cd998523b7837a83e504",
       "project": "iotdb-tsfile",
       "repo": "apache/tsfile",
@@ -2702,6 +2740,24 @@
         "mooncake-transfer-engine/src/transfer_engine_impl.cpp",
         "mooncake-transfer-engine/src/transport/ascend_transport/ascend_direct_transport/ascend_direct_transport.cpp",
         "mooncake-transfer-engine/src/transport/nvlink_transport/nvlink_host_numa_allocation.cpp"
+      ]
+    },
+    {
+      "id": "kvcache-ai/Mooncake:90368daacca4e411094949c22b292683acb5bbc0",
+      "project": "mooncake-store",
+      "repo": "kvcache-ai/Mooncake",
+      "base": "888fc1d09ac67f9aaa2d6690c3654a19b1dfd7df",
+      "head": "90368daacca4e411094949c22b292683acb5bbc0",
+      "kind": "architecture",
+      "paths": [
+        "mooncake-store/include/allocation_strategy.h",
+        "mooncake-store/include/master_admin_service.h",
+        "mooncake-store/src/master_admin_service.cpp",
+        "mooncake-store/src/master_service.cpp",
+        "mooncake-transfer-engine/tent/include/tent/transport/nvlink/nvlink_transport.h",
+        "mooncake-transfer-engine/tent/src/metrics/config_loader.cpp",
+        "mooncake-transfer-engine/tent/src/transport/memfabric/memfabric_transport.cpp",
+        "mooncake-transfer-engine/tent/src/transport/nvlink/nvlink_transport.cpp"
       ]
     },
     {
