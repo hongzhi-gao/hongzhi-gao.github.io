@@ -2,19 +2,29 @@
   "version": 1,
   "repositories": {
     "apache/iotdb": {
-      "head": "432a999b0587a2256afc0b342a807a46bf07f406",
-      "scannedAt": "2026-12-08T13:29:00.379Z"
+      "head": "3532cc6a3cd26a05102c8708ecfee8d4649bb891",
+      "scannedAt": "2026-12-10T17:00:48.244Z"
     },
     "apache/tsfile": {
-      "head": "dfcfeaf26f90ae0a0d84d2cb0f2a1215cbce49cf",
-      "scannedAt": "2026-12-08T13:29:00.379Z"
+      "head": "39fb3dffcbb638365ad2d3e9f1bdc0e19d06d05a",
+      "scannedAt": "2026-12-10T17:00:48.244Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "90368daacca4e411094949c22b292683acb5bbc0",
-      "scannedAt": "2026-12-08T13:29:00.379Z"
+      "head": "bbaf4e40c058f7e8f6db6ca1cbac8bc45d68e2ee",
+      "scannedAt": "2026-12-10T17:00:48.244Z"
     }
   },
   "records": [
+    {
+      "key": "apache/tsfile:pull:1226",
+      "repo": "apache/tsfile",
+      "title": "Support VARIANT fields in Java table schemas",
+      "date": "2026-12-10T11:12:21Z",
+      "status": "open",
+      "role": "author",
+      "url": "https://github.com/apache/tsfile/pull/1226",
+      "module": "tsfile"
+    },
     {
       "key": "apache/iotdb:commit:2b3af13d3bbe4a175ba2d83b86a5f92de2ec9d93",
       "repo": "apache/iotdb",
@@ -2211,6 +2221,34 @@
       ]
     },
     {
+      "id": "apache/iotdb:3532cc6a3cd26a05102c8708ecfee8d4649bb891",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "432a999b0587a2256afc0b342a807a46bf07f406",
+      "head": "3532cc6a3cd26a05102c8708ecfee8d4649bb891",
+      "kind": "high-risk",
+      "paths": [
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/IoTConsensusServerImpl.java",
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/log/ConsensusReqReader.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/StorageEngine.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/DataRegion.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/task/AbstractCompactionTask.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/TsFileProcessor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/tsfile/TsFileManager.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/wal/io/WALMetaData.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/wal/node/WALNode.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/wal/utils/WALFileUtils.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/load/TsFileStructureCorruptionUtils.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/load/active/ActiveLoadTsFileLoader.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/load/converter/LoadTableStatementDataTypeConvertExecutionVisitor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/load/converter/LoadTreeTsFileTabletIterator.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/load/disk/ILoadDiskSelector.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/load/disk/InheritSystemMultiDisksStrategySelector.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/load/disk/MinIOSelector.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/load/util/LoadUtil.java"
+      ]
+    },
+    {
       "id": "apache/iotdb:432a999b0587a2256afc0b342a807a46bf07f406",
       "project": "iotdb-tsfile",
       "repo": "apache/iotdb",
@@ -2370,6 +2408,56 @@
         "java/tsfile/src/main/java/org/apache/tsfile/utils/ReadWriteIOUtils.java",
         "java/tsfile/src/main/java/org/apache/tsfile/utils/TimeDuration.java",
         "java/tsfile/src/main/java/org/apache/tsfile/write/record/Tablet.java"
+      ]
+    },
+    {
+      "id": "apache/tsfile:39fb3dffcbb638365ad2d3e9f1bdc0e19d06d05a",
+      "project": "iotdb-tsfile",
+      "repo": "apache/tsfile",
+      "base": "dfcfeaf26f90ae0a0d84d2cb0f2a1215cbce49cf",
+      "head": "39fb3dffcbb638365ad2d3e9f1bdc0e19d06d05a",
+      "kind": "architecture",
+      "paths": [
+        "cpp/src/common/allocator/byte_stream.h",
+        "cpp/src/common/allocator/mem_alloc.cc",
+        "cpp/src/common/allocator/page_arena.h",
+        "cpp/src/common/device_id.cc",
+        "cpp/src/common/row_record.h",
+        "cpp/src/common/schema.h",
+        "cpp/src/common/tablet.cc",
+        "cpp/src/common/tablet.h",
+        "cpp/src/common/tsfile_common.cc",
+        "cpp/src/common/tsfile_common.h",
+        "cpp/src/compress/lz4_compressor.h",
+        "cpp/src/compress/lzma2_compressor.h",
+        "cpp/src/compress/zstd_compressor.h",
+        "cpp/src/cwrapper/tsfile_cwrapper.cc",
+        "cpp/src/dataset/dataset_index.cc",
+        "cpp/src/encoding/alp/alp_traits.h",
+        "cpp/src/encoding/chimp_decoder.h",
+        "cpp/src/encoding/chimp_encoder.h",
+        "cpp/src/encoding/dictionary_encoder.h",
+        "cpp/src/encoding/plain_encoder.h",
+        "cpp/src/encoding/ts2diff_decoder.h",
+        "cpp/src/encoding/ts2diff_encoder.h",
+        "cpp/src/encoding/zigzag_encoder.h",
+        "cpp/src/file/cached_random_access_read_file.cc",
+        "cpp/src/file/local_random_access_read_file.cc",
+        "cpp/src/file/local_random_access_read_file.h",
+        "cpp/src/file/s3_random_access_read_file.cc",
+        "cpp/src/file/s3_signing.cc",
+        "cpp/src/file/tsfile_io_reader.cc",
+        "cpp/src/file/tsfile_io_reader.h",
+        "cpp/src/file/tsfile_io_writer.cc",
+        "cpp/src/file/tsfile_io_writer.h",
+        "cpp/src/file/write_file.h",
+        "cpp/src/reader/aligned_chunk_reader.cc",
+        "cpp/src/reader/block/device_ordered_tsblock_reader.cc",
+        "cpp/src/reader/block/single_device_tsblock_reader.h",
+        "cpp/src/reader/bloom_filter.cc",
+        "cpp/src/reader/chunk_reader.cc",
+        "cpp/src/reader/expression.cc",
+        "cpp/src/reader/filter/filter_type.h"
       ]
     },
     {
@@ -2835,6 +2923,56 @@
         "mooncake-transfer-engine/include/transfer_engine_impl.h",
         "mooncake-transfer-engine/include/transfer_metadata.h",
         "mooncake-transfer-engine/include/transfer_metadata_plugin.h"
+      ]
+    },
+    {
+      "id": "kvcache-ai/Mooncake:bbaf4e40c058f7e8f6db6ca1cbac8bc45d68e2ee",
+      "project": "mooncake-store",
+      "repo": "kvcache-ai/Mooncake",
+      "base": "90368daacca4e411094949c22b292683acb5bbc0",
+      "head": "bbaf4e40c058f7e8f6db6ca1cbac8bc45d68e2ee",
+      "kind": "high-risk",
+      "paths": [
+        "mooncake-store/include/client_service.h",
+        "mooncake-store/include/cold_write.h",
+        "mooncake-store/include/cold_write_journal.h",
+        "mooncake-store/include/config/offload_config.h",
+        "mooncake-store/include/embedded_master.h",
+        "mooncake-store/include/engram_coordinator.h",
+        "mooncake-store/include/eviction/coordinator.h",
+        "mooncake-store/include/eviction/offloading_reclaimer.h",
+        "mooncake-store/include/eviction_strategy.h",
+        "mooncake-store/include/file_storage.h",
+        "mooncake-store/include/gather_read.h",
+        "mooncake-store/include/local_ssd/manager.h",
+        "mooncake-store/include/master_client.h",
+        "mooncake-store/include/master_config.h",
+        "mooncake-store/include/master_metric_manager.h",
+        "mooncake-store/include/master_rpc_contract.h",
+        "mooncake-store/include/master_service.h",
+        "mooncake-store/include/metadata/object_state.h",
+        "mooncake-store/include/object_runtime_state.h",
+        "mooncake-store/include/pyclient.h",
+        "mooncake-store/include/real_client.h",
+        "mooncake-store/include/rpc_helper.h",
+        "mooncake-store/include/rpc_service.h",
+        "mooncake-store/include/rpc_worker_pool.h",
+        "mooncake-store/include/sibling_rpc_services.h",
+        "mooncake-store/include/storage/distributed/distributed_storage_backend.h",
+        "mooncake-store/include/storage/distributed/fs_adapter.h",
+        "mooncake-store/include/storage/distributed/posix_fs_adapter.h",
+        "mooncake-store/include/types.h",
+        "mooncake-store/include/weight_management.h",
+        "mooncake-store/include/weight_metadata_store.h",
+        "mooncake-store/include/weight_store_backend.h",
+        "mooncake-store/include/weight_store_manager.h",
+        "mooncake-store/src/CMakeLists.txt",
+        "mooncake-store/src/client_service.cpp",
+        "mooncake-store/src/cold_write_journal.cpp",
+        "mooncake-store/src/dummy_client.cpp",
+        "mooncake-store/src/embedded_master.cpp",
+        "mooncake-store/src/eviction/coordinator.cpp",
+        "mooncake-store/src/eviction/offloading_reclaimer.cpp"
       ]
     },
     {
