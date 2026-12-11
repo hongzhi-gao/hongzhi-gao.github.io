@@ -2,16 +2,16 @@
   "version": 1,
   "repositories": {
     "apache/iotdb": {
-      "head": "3532cc6a3cd26a05102c8708ecfee8d4649bb891",
-      "scannedAt": "2026-12-10T17:00:48.244Z"
+      "head": "223f4c93a57f7dffeee66bcbd508b69bcc97adc5",
+      "scannedAt": "2026-12-11T18:26:55.506Z"
     },
     "apache/tsfile": {
-      "head": "39fb3dffcbb638365ad2d3e9f1bdc0e19d06d05a",
-      "scannedAt": "2026-12-10T17:00:48.244Z"
+      "head": "c479cbf8cb8867294a5a0141c91834984dfccaf6",
+      "scannedAt": "2026-12-11T18:26:55.506Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "bbaf4e40c058f7e8f6db6ca1cbac8bc45d68e2ee",
-      "scannedAt": "2026-12-10T17:00:48.244Z"
+      "head": "b5e7c879815b694bc5862431e23d895c112516e0",
+      "scannedAt": "2026-12-11T18:26:55.506Z"
     }
   },
   "records": [
@@ -2923,6 +2923,56 @@
         "mooncake-transfer-engine/include/transfer_engine_impl.h",
         "mooncake-transfer-engine/include/transfer_metadata.h",
         "mooncake-transfer-engine/include/transfer_metadata_plugin.h"
+      ]
+    },
+    {
+      "id": "kvcache-ai/Mooncake:b5e7c879815b694bc5862431e23d895c112516e0",
+      "project": "mooncake-store",
+      "repo": "kvcache-ai/Mooncake",
+      "base": "bbaf4e40c058f7e8f6db6ca1cbac8bc45d68e2ee",
+      "head": "b5e7c879815b694bc5862431e23d895c112516e0",
+      "kind": "high-risk",
+      "paths": [
+        "mooncake-store/benchmarks/allocation_strategy_bench.cpp",
+        "mooncake-store/benchmarks/offset_allocator_concurrency_bench.cpp",
+        "mooncake-store/benchmarks/storage_backend_bench.cpp",
+        "mooncake-store/benchmarks/store_kv_bench.py",
+        "mooncake-store/benchmarks/test_store_kv_bench.py",
+        "mooncake-store/include/allocation_strategy.h",
+        "mooncake-store/include/allocator.h",
+        "mooncake-store/include/client_offboarding.h",
+        "mooncake-store/include/client_service.h",
+        "mooncake-store/include/common/prefix_matcher.h",
+        "mooncake-store/include/config/offload_config.h",
+        "mooncake-store/include/config/offload_read_chunk_config.h",
+        "mooncake-store/include/dynamic_replication_controller.h",
+        "mooncake-store/include/file_interface.h",
+        "mooncake-store/include/file_storage.h",
+        "mooncake-store/include/local_hot_cache.h",
+        "mooncake-store/include/local_ssd/manager.h",
+        "mooncake-store/include/master_client.h",
+        "mooncake-store/include/master_config.h",
+        "mooncake-store/include/master_metric_manager.h",
+        "mooncake-store/include/master_rpc_contract.h",
+        "mooncake-store/include/master_service.h",
+        "mooncake-store/include/offload_read_scheduler.h",
+        "mooncake-store/include/placement/candidate.h",
+        "mooncake-store/include/placement/index.h",
+        "mooncake-store/include/placement/replica_allocator.h",
+        "mooncake-store/include/real_client.h",
+        "mooncake-store/include/rpc_service.h",
+        "mooncake-store/include/segment.h",
+        "mooncake-store/include/segment/catalog.h",
+        "mooncake-store/include/segment/mounted_region.h",
+        "mooncake-store/include/segment/pool.h",
+        "mooncake-store/include/segment/pool_read_access.h",
+        "mooncake-store/include/segment/pool_write_access.h",
+        "mooncake-store/include/segment/region.h",
+        "mooncake-store/include/segment/region_driver.h",
+        "mooncake-store/include/segment/transaction.h",
+        "mooncake-store/include/segment_allocator_registration.h",
+        "mooncake-store/include/storage_backend.h",
+        "mooncake-store/include/storage_usage.h"
       ]
     },
     {
