@@ -2,16 +2,16 @@
   "version": 1,
   "repositories": {
     "apache/iotdb": {
-      "head": "223f4c93a57f7dffeee66bcbd508b69bcc97adc5",
-      "scannedAt": "2026-12-11T18:26:55.506Z"
+      "head": "0ae73a95bac8e0fd74a6b5ff887ba57452b84140",
+      "scannedAt": "2026-12-13T16:17:48.984Z"
     },
     "apache/tsfile": {
-      "head": "c479cbf8cb8867294a5a0141c91834984dfccaf6",
-      "scannedAt": "2026-12-11T18:26:55.506Z"
+      "head": "b122e8baddf3a26e8cc9de133b0e9f19157a2097",
+      "scannedAt": "2026-12-13T16:17:48.984Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "b5e7c879815b694bc5862431e23d895c112516e0",
-      "scannedAt": "2026-12-11T18:26:55.506Z"
+      "head": "f6efa278f3378df138c344f24754ace021e0f8e4",
+      "scannedAt": "2026-12-13T16:17:48.984Z"
     }
   },
   "records": [
@@ -1998,6 +1998,23 @@
   ],
   "pending": [
     {
+      "id": "apache/iotdb:0ae73a95bac8e0fd74a6b5ff887ba57452b84140",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "223f4c93a57f7dffeee66bcbd508b69bcc97adc5",
+      "head": "0ae73a95bac8e0fd74a6b5ff887ba57452b84140",
+      "kind": "architecture",
+      "paths": [
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/tsfile/TsFileResource.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/tsfile/timeindex/ArrayDeviceTimeIndex.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/tsfile/timeindex/ITimeIndex.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/tsfile/timeindex/StandaloneArrayDeviceTimeIndex.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/tsfile/timeindex/StandaloneDeviceIdCanonicalizer.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/tsfile/timeindex/TimeIndexLevel.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/rescon/memory/TsFileResourceManager.java"
+      ]
+    },
+    {
       "id": "apache/iotdb:0dca7d61a1b45f384577d350a8d4f18924e3cd5e",
       "project": "iotdb-tsfile",
       "repo": "apache/iotdb",
@@ -2602,6 +2619,17 @@
       ]
     },
     {
+      "id": "apache/tsfile:b122e8baddf3a26e8cc9de133b0e9f19157a2097",
+      "project": "iotdb-tsfile",
+      "repo": "apache/tsfile",
+      "base": "c479cbf8cb8867294a5a0141c91834984dfccaf6",
+      "head": "b122e8baddf3a26e8cc9de133b0e9f19157a2097",
+      "kind": "architecture",
+      "paths": [
+        "cpp/src/common/device_id.cc"
+      ]
+    },
+    {
       "id": "apache/tsfile:dfcfeaf26f90ae0a0d84d2cb0f2a1215cbce49cf",
       "project": "iotdb-tsfile",
       "repo": "apache/tsfile",
@@ -3070,6 +3098,17 @@
         "mooncake-transfer-engine/src/transport/nvlink_transport/nvlink_transport.cpp",
         "mooncake-transfer-engine/tent/src/metrics/CMakeLists.txt",
         "mooncake-transfer-engine/tent/src/metrics/tent_metrics.cpp"
+      ]
+    },
+    {
+      "id": "kvcache-ai/Mooncake:f6efa278f3378df138c344f24754ace021e0f8e4",
+      "project": "mooncake-store",
+      "repo": "kvcache-ai/Mooncake",
+      "base": "b5e7c879815b694bc5862431e23d895c112516e0",
+      "head": "f6efa278f3378df138c344f24754ace021e0f8e4",
+      "kind": "architecture",
+      "paths": [
+        "mooncake-store/src/ha/oplog/oplog_batch_standby_reader.cpp"
       ]
     }
   ],
