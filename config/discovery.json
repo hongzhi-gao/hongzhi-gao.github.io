@@ -2,25 +2,85 @@
   "version": 1,
   "repositories": {
     "apache/iotdb": {
-      "head": "0ae73a95bac8e0fd74a6b5ff887ba57452b84140",
-      "scannedAt": "2026-12-13T16:17:48.984Z"
+      "head": "dcd94a316defa5ec28793c5cc4dd82ba8eec7471",
+      "scannedAt": "2026-12-14T17:44:39.800Z"
     },
     "apache/tsfile": {
-      "head": "b122e8baddf3a26e8cc9de133b0e9f19157a2097",
-      "scannedAt": "2026-12-13T16:17:48.984Z"
+      "head": "f1f5b749dc966b7a910175d5deab2ca8e4b7c65a",
+      "scannedAt": "2026-12-14T17:44:39.800Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "f6efa278f3378df138c344f24754ace021e0f8e4",
-      "scannedAt": "2026-12-13T16:17:48.984Z"
+      "head": "fa1d59a1843bd2eec92a928efb39e04418e14bf9",
+      "scannedAt": "2026-12-14T17:44:39.800Z"
     }
   },
   "records": [
+    {
+      "key": "apache/iotdb:pull:19643",
+      "repo": "apache/iotdb",
+      "title": "[To dev/1.3] Backport C++ Session fixes, C API DATE/BLOB support and Fast Last Query",
+      "date": "2026-12-14T11:37:21Z",
+      "status": "open",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/pull/19643",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:pull:19633",
+      "repo": "apache/iotdb",
+      "title": "[To dev/1.3] Fix snapshots of deleted TsFile resources during DataNode removal",
+      "date": "2026-12-14T07:01:55Z",
+      "status": "open",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/pull/19633",
+      "module": "storage-engine"
+    },
+    {
+      "key": "apache/iotdb:pull:19632",
+      "repo": "apache/iotdb",
+      "title": "[To dev/1.3] Fix snapshot omission of closing TsFiles",
+      "date": "2026-12-14T07:01:53Z",
+      "status": "open",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/pull/19632",
+      "module": "storage-engine"
+    },
+    {
+      "key": "apache/iotdb:pull:19625",
+      "repo": "apache/iotdb",
+      "title": "[To dev/1.3] Fix deletion WAL logging and flush completion ordering",
+      "date": "2026-12-14T03:20:40Z",
+      "status": "open",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/pull/19625",
+      "module": "storage-engine"
+    },
+    {
+      "key": "apache/iotdb:review:6323937368",
+      "repo": "apache/iotdb",
+      "title": "[To dev/1.3] Fix DataRegion snapshot creation and recovery when hard links are unsupported",
+      "date": "2026-12-14T02:26:36Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19623#pullrequestreview-6323937368",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:pull:19623",
+      "repo": "apache/iotdb",
+      "title": "[To dev/1.3] Fix DataRegion snapshot creation and recovery when hard links are unsupported",
+      "date": "2026-12-14T01:42:47Z",
+      "status": "open",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/pull/19623",
+      "module": null
+    },
     {
       "key": "apache/tsfile:pull:1226",
       "repo": "apache/tsfile",
       "title": "Support VARIANT fields in Java table schemas",
       "date": "2026-12-10T11:12:21Z",
-      "status": "open",
+      "status": "closed",
       "role": "author",
       "url": "https://github.com/apache/tsfile/pull/1226",
       "module": "tsfile"
@@ -2337,6 +2397,15 @@
       ]
     },
     {
+      "id": "apache/iotdb:dcd94a316defa5ec28793c5cc4dd82ba8eec7471",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "0ae73a95bac8e0fd74a6b5ff887ba57452b84140",
+      "head": "dcd94a316defa5ec28793c5cc4dd82ba8eec7471",
+      "kind": "high-risk",
+      "paths": []
+    },
+    {
       "id": "apache/iotdb:dd4a247e5e57ad7eb8a9bdc244793207744da552",
       "project": "iotdb-tsfile",
       "repo": "apache/iotdb",
@@ -2651,6 +2720,18 @@
         "cpp/src/reader/expression.h",
         "cpp/src/reader/filter/bind_expression.cc",
         "cpp/src/reader/read_chunk_header.h"
+      ]
+    },
+    {
+      "id": "apache/tsfile:f1f5b749dc966b7a910175d5deab2ca8e4b7c65a",
+      "project": "iotdb-tsfile",
+      "repo": "apache/tsfile",
+      "base": "b122e8baddf3a26e8cc9de133b0e9f19157a2097",
+      "head": "f1f5b749dc966b7a910175d5deab2ca8e4b7c65a",
+      "kind": "architecture",
+      "paths": [
+        "cpp/src/common/tsfile_common.cc",
+        "cpp/src/file/tsfile_io_reader.cc"
       ]
     },
     {
@@ -3109,6 +3190,56 @@
       "kind": "architecture",
       "paths": [
         "mooncake-store/src/ha/oplog/oplog_batch_standby_reader.cpp"
+      ]
+    },
+    {
+      "id": "kvcache-ai/Mooncake:fa1d59a1843bd2eec92a928efb39e04418e14bf9",
+      "project": "mooncake-store",
+      "repo": "kvcache-ai/Mooncake",
+      "base": "f6efa278f3378df138c344f24754ace021e0f8e4",
+      "head": "fa1d59a1843bd2eec92a928efb39e04418e14bf9",
+      "kind": "high-risk",
+      "paths": [
+        "mooncake-store/include/client_master_address.h",
+        "mooncake-store/include/client_offboarding.h",
+        "mooncake-store/include/client_service.h",
+        "mooncake-store/include/client_session_event.h",
+        "mooncake-store/include/client_session_event_dispatcher.h",
+        "mooncake-store/include/client_session_registry.h",
+        "mooncake-store/include/eviction/coordinator.h",
+        "mooncake-store/include/file_storage.h",
+        "mooncake-store/include/ha/leadership/backends/etcd/etcd_leader_coordinator.h",
+        "mooncake-store/include/ha/leadership/leader_coordinator.h",
+        "mooncake-store/include/ha/oplog/ha_journal.h",
+        "mooncake-store/include/ha/snapshot/batch_oplog/batch_oplog_snapshot_coordinator.h",
+        "mooncake-store/include/ha/snapshot/batch_oplog/capture.h",
+        "mooncake-store/include/ha/snapshot/batch_oplog/writer.h",
+        "mooncake-store/include/ha/standby_controller.h",
+        "mooncake-store/include/hot_standby_service.h",
+        "mooncake-store/include/master_admin_service.h",
+        "mooncake-store/include/master_config.h",
+        "mooncake-store/include/master_rpc_contract.h",
+        "mooncake-store/include/master_service.h",
+        "mooncake-store/include/storage/dfs_manager.h",
+        "mooncake-store/include/storage/kvcs_manager.h",
+        "mooncake-store/include/storage/storage_eviction_host.h",
+        "mooncake-store/src/CMakeLists.txt",
+        "mooncake-store/src/client_master_address.cpp",
+        "mooncake-store/src/client_offboarding.cpp",
+        "mooncake-store/src/client_service.cpp",
+        "mooncake-store/src/client_session_event_dispatcher.cpp",
+        "mooncake-store/src/client_session_registry.cpp",
+        "mooncake-store/src/eviction/coordinator.cpp",
+        "mooncake-store/src/file_storage.cpp",
+        "mooncake-store/src/ha/leadership/backends/etcd/etcd_leader_coordinator.cpp",
+        "mooncake-store/src/ha/leadership/master_service_supervisor.cpp",
+        "mooncake-store/src/ha/oplog/ha_journal.cpp",
+        "mooncake-store/src/ha/oplog/ordered_oplog_writer.cpp",
+        "mooncake-store/src/ha/snapshot/batch_oplog/batch_oplog_snapshot_coordinator.cpp",
+        "mooncake-store/src/ha/snapshot/batch_oplog/writer.cpp",
+        "mooncake-store/src/ha/standby_controller.cpp",
+        "mooncake-store/src/hot_standby_service.cpp",
+        "mooncake-store/src/master_admin_service.cpp"
       ]
     }
   ],
