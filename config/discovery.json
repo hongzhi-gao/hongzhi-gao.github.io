@@ -2,25 +2,45 @@
   "version": 1,
   "repositories": {
     "apache/iotdb": {
-      "head": "dcd94a316defa5ec28793c5cc4dd82ba8eec7471",
-      "scannedAt": "2026-12-14T17:44:39.800Z"
+      "head": "8f825cce06c07b2a44fb49b6949607709bf962fc",
+      "scannedAt": "2026-12-15T21:54:56.630Z"
     },
     "apache/tsfile": {
-      "head": "f1f5b749dc966b7a910175d5deab2ca8e4b7c65a",
-      "scannedAt": "2026-12-14T17:44:39.800Z"
+      "head": "e9af346d392ab4c8eedc176591d544c98d7e15ac",
+      "scannedAt": "2026-12-15T21:54:56.630Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "fa1d59a1843bd2eec92a928efb39e04418e14bf9",
-      "scannedAt": "2026-12-14T17:44:39.800Z"
+      "head": "5bd74bcbf1d1f709100702f56001a4da7194cd0e",
+      "scannedAt": "2026-12-15T21:54:56.630Z"
     }
   },
   "records": [
+    {
+      "key": "apache/iotdb:pull:19655",
+      "repo": "apache/iotdb",
+      "title": "[Metrics] Expose configured Thrift connection limits on DataNodes and ConfigNodes",
+      "date": "2026-12-15T10:38:54Z",
+      "status": "open",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/pull/19655",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:pull:1239",
+      "repo": "apache/tsfile",
+      "title": "[Java] Add a shared VariantArray for Tablet and Column",
+      "date": "2026-12-15T06:53:28Z",
+      "status": "open",
+      "role": "author",
+      "url": "https://github.com/apache/tsfile/pull/1239",
+      "module": null
+    },
     {
       "key": "apache/iotdb:pull:19643",
       "repo": "apache/iotdb",
       "title": "[To dev/1.3] Backport C++ Session fixes, C API DATE/BLOB support and Fast Last Query",
       "date": "2026-12-14T11:37:21Z",
-      "status": "open",
+      "status": "merged",
       "role": "author",
       "url": "https://github.com/apache/iotdb/pull/19643",
       "module": null
@@ -30,7 +50,7 @@
       "repo": "apache/iotdb",
       "title": "[To dev/1.3] Fix snapshots of deleted TsFile resources during DataNode removal",
       "date": "2026-12-14T07:01:55Z",
-      "status": "open",
+      "status": "merged",
       "role": "author",
       "url": "https://github.com/apache/iotdb/pull/19633",
       "module": "storage-engine"
@@ -40,7 +60,7 @@
       "repo": "apache/iotdb",
       "title": "[To dev/1.3] Fix snapshot omission of closing TsFiles",
       "date": "2026-12-14T07:01:53Z",
-      "status": "open",
+      "status": "merged",
       "role": "author",
       "url": "https://github.com/apache/iotdb/pull/19632",
       "module": "storage-engine"
@@ -50,7 +70,7 @@
       "repo": "apache/iotdb",
       "title": "[To dev/1.3] Fix deletion WAL logging and flush completion ordering",
       "date": "2026-12-14T03:20:40Z",
-      "status": "open",
+      "status": "merged",
       "role": "author",
       "url": "https://github.com/apache/iotdb/pull/19625",
       "module": "storage-engine"
@@ -70,7 +90,7 @@
       "repo": "apache/iotdb",
       "title": "[To dev/1.3] Fix DataRegion snapshot creation and recovery when hard links are unsupported",
       "date": "2026-12-14T01:42:47Z",
-      "status": "open",
+      "status": "merged",
       "role": "author",
       "url": "https://github.com/apache/iotdb/pull/19623",
       "module": null
@@ -2298,6 +2318,59 @@
       ]
     },
     {
+      "id": "apache/iotdb:19623",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "7938d0e8050f6a2d7bea61aad2018ed212cbb907",
+      "head": "be51a82c95dad381010d96ee84bc09aa79065404",
+      "number": 19623,
+      "kind": "high-risk",
+      "paths": [
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/IoTConsensusServerImpl.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/snapshot/SnapshotFileUtils.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/snapshot/SnapshotLoader.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/snapshot/SnapshotTaker.java"
+      ]
+    },
+    {
+      "id": "apache/iotdb:19625",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "80956016b2abb9ce07a4fb5d6a676b2918e61076",
+      "head": "7938d0e8050f6a2d7bea61aad2018ed212cbb907",
+      "number": 19625,
+      "kind": "architecture",
+      "paths": [
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/TsFileProcessor.java"
+      ]
+    },
+    {
+      "id": "apache/iotdb:19632",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "e5b98286681d1e5a83467ef474ee814c8cf60d4e",
+      "head": "80956016b2abb9ce07a4fb5d6a676b2918e61076",
+      "number": 19632,
+      "kind": "high-risk",
+      "paths": [
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/DataRegion.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/snapshot/SnapshotTaker.java"
+      ]
+    },
+    {
+      "id": "apache/iotdb:19633",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "7980983093fdb38522590723be56aeb7cbde2ceb",
+      "head": "e5b98286681d1e5a83467ef474ee814c8cf60d4e",
+      "number": 19633,
+      "kind": "high-risk",
+      "paths": [
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/snapshot/SnapshotTaker.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/tsfile/TsFileResource.java"
+      ]
+    },
+    {
       "id": "apache/iotdb:3532cc6a3cd26a05102c8708ecfee8d4649bb891",
       "project": "iotdb-tsfile",
       "repo": "apache/iotdb",
@@ -2365,6 +2438,19 @@
         "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/load/LoadTsFileManager.java",
         "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/load/splitter/TsFileSplitter.java",
         "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/load/util/LoadProgressLog.java"
+      ]
+    },
+    {
+      "id": "apache/iotdb:8f825cce06c07b2a44fb49b6949607709bf962fc",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "dcd94a316defa5ec28793c5cc4dd82ba8eec7471",
+      "head": "8f825cce06c07b2a44fb49b6949607709bf962fc",
+      "kind": "architecture",
+      "paths": [
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/StorageEngine.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/load/active/ActiveLoadTsFileLoader.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/load/converter/LoadTreeTsFileTabletIterator.java"
       ]
     },
     {
@@ -2723,6 +2809,23 @@
       ]
     },
     {
+      "id": "apache/tsfile:e9af346d392ab4c8eedc176591d544c98d7e15ac",
+      "project": "iotdb-tsfile",
+      "repo": "apache/tsfile",
+      "base": "f1f5b749dc966b7a910175d5deab2ca8e4b7c65a",
+      "head": "e9af346d392ab4c8eedc176591d544c98d7e15ac",
+      "kind": "architecture",
+      "paths": [
+        "cpp/src/common/tsfile_common.cc",
+        "cpp/src/common/tsfile_common.h",
+        "cpp/src/file/tsfile_io_writer.cc",
+        "cpp/src/file/tsfile_io_writer.h",
+        "cpp/src/utils/date_utils.h",
+        "cpp/src/writer/tsfile_writer.cc",
+        "cpp/src/writer/tsfile_writer.h"
+      ]
+    },
+    {
       "id": "apache/tsfile:f1f5b749dc966b7a910175d5deab2ca8e4b7c65a",
       "project": "iotdb-tsfile",
       "repo": "apache/tsfile",
@@ -2846,6 +2949,56 @@
         "mooncake-transfer-engine/src/transport/ascend_transport/ascend_direct_transport/ascend_direct_transport.cpp",
         "mooncake-transfer-engine/src/transport/nvlink_transport/nvlink_transport.cpp",
         "mooncake-transfer-engine/tent/src/python/pybind.cpp"
+      ]
+    },
+    {
+      "id": "kvcache-ai/Mooncake:5bd74bcbf1d1f709100702f56001a4da7194cd0e",
+      "project": "mooncake-store",
+      "repo": "kvcache-ai/Mooncake",
+      "base": "fa1d59a1843bd2eec92a928efb39e04418e14bf9",
+      "head": "5bd74bcbf1d1f709100702f56001a4da7194cd0e",
+      "kind": "high-risk",
+      "paths": [
+        "mooncake-store/benchmarks/batch_evict_bench.cpp",
+        "mooncake-store/benchmarks/storage_backend_bench.cpp",
+        "mooncake-store/benchmarks/test_storage_backend_bench.py",
+        "mooncake-store/include/file_storage.h",
+        "mooncake-store/include/metadata/object_route.h",
+        "mooncake-store/include/object_metadata.h",
+        "mooncake-store/include/storage_backend.h",
+        "mooncake-store/include/transfer_task.h",
+        "mooncake-store/src/config/file_storage_config.cpp",
+        "mooncake-store/src/file_storage.cpp",
+        "mooncake-store/src/metadata/lease_eviction_index.cpp",
+        "mooncake-store/src/real_client_main.cpp",
+        "mooncake-store/src/storage_backend.cpp",
+        "mooncake-store/src/transfer_task.cpp",
+        "mooncake-transfer-engine/allocator/ascend_allocator/CMakeLists.txt",
+        "mooncake-transfer-engine/allocator/ascend_allocator/ascend_allocator.cpp",
+        "mooncake-transfer-engine/include/ascend_allocator.h",
+        "mooncake-transfer-engine/include/ascend_device_index.h",
+        "mooncake-transfer-engine/include/config.h",
+        "mooncake-transfer-engine/include/transfer_metadata.h",
+        "mooncake-transfer-engine/include/transport/ascend_transport/ascend_direct_transport/adxl_compat.h",
+        "mooncake-transfer-engine/include/transport/ascend_transport/ascend_direct_transport/ascend_direct_transport.h",
+        "mooncake-transfer-engine/include/transport/ascend_transport/ascend_direct_transport/async_transfer_executor.h",
+        "mooncake-transfer-engine/include/transport/ascend_transport/ascend_direct_transport/hixl_compat.h",
+        "mooncake-transfer-engine/include/transport/ascend_transport/ascend_direct_transport/host_memory_pin.h",
+        "mooncake-transfer-engine/include/transport/ascend_transport/ascend_direct_transport/local_copy_engine.h",
+        "mooncake-transfer-engine/include/transport/ascend_transport/ascend_direct_transport/shared_host_mapper.h",
+        "mooncake-transfer-engine/include/transport/ascend_transport/ascend_direct_transport/slice_dispatcher.h",
+        "mooncake-transfer-engine/include/transport/ascend_transport/ascend_direct_transport/sync_transfer_executor.h",
+        "mooncake-transfer-engine/include/transport/ascend_transport/ascend_direct_transport/transfer_executor_base.h",
+        "mooncake-transfer-engine/include/transport/ascend_transport/ascend_direct_transport/utils.h",
+        "mooncake-transfer-engine/include/transport/transport.h",
+        "mooncake-transfer-engine/src/ascend_allocator_bridge.cpp",
+        "mooncake-transfer-engine/src/config.cpp",
+        "mooncake-transfer-engine/src/transfer_engine.cpp",
+        "mooncake-transfer-engine/src/transfer_metadata.cpp",
+        "mooncake-transfer-engine/src/transport/ascend_transport/CMakeLists.txt",
+        "mooncake-transfer-engine/src/transport/ascend_transport/ascend_direct_transport/ascend_direct_transport.cpp",
+        "mooncake-transfer-engine/src/transport/ascend_transport/ascend_direct_transport/async_transfer_executor.cpp",
+        "mooncake-transfer-engine/src/transport/ascend_transport/ascend_direct_transport/host_memory_pin.cpp"
       ]
     },
     {
