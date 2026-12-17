@@ -2,25 +2,265 @@
   "version": 1,
   "repositories": {
     "apache/iotdb": {
-      "head": "8f825cce06c07b2a44fb49b6949607709bf962fc",
-      "scannedAt": "2026-12-15T21:54:56.630Z"
+      "head": "bf267418c8177fe79224e35630ce5bd122cdc9e5",
+      "scannedAt": "2026-12-17T08:39:37.403Z"
     },
     "apache/tsfile": {
-      "head": "e9af346d392ab4c8eedc176591d544c98d7e15ac",
-      "scannedAt": "2026-12-15T21:54:56.630Z"
+      "head": "9bfc319a92f02ebd16f830f943ee8e58b84be7c9",
+      "scannedAt": "2026-12-17T08:39:37.403Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "5bd74bcbf1d1f709100702f56001a4da7194cd0e",
-      "scannedAt": "2026-12-15T21:54:56.630Z"
+      "head": "1b2ba0ebae6f5f45e5b7acbd630580b1eb8d303f",
+      "scannedAt": "2026-12-17T08:39:37.403Z"
     }
   },
   "records": [
+    {
+      "key": "apache/iotdb:pull:19682",
+      "repo": "apache/iotdb",
+      "title": "[To dev/1.3] Package and verify tree model examples in the C++ SDK",
+      "date": "2026-12-17T03:58:19Z",
+      "status": "open",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/pull/19682",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:commit:a7a9bdf2f6a0c3c6009ebc9d1d37c67834a3c00b",
+      "repo": "apache/iotdb",
+      "title": "Use Windows bsdtar to extract the C++ SDK for example verification (#19671)",
+      "date": "2026-12-17T01:37:30Z",
+      "status": "committed",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/commit/a7a9bdf2f6a0c3c6009ebc9d1d37c67834a3c00b",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:pull:19671",
+      "repo": "apache/iotdb",
+      "title": "Fix Windows C++ package verification when unzip is unavailable",
+      "date": "2026-12-16T12:01:34Z",
+      "status": "merged",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/pull/19671",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:review:6365869178",
+      "repo": "apache/tsfile",
+      "title": "[Java] Add a shared VariantArray for Tablet and Column",
+      "date": "2026-12-16T06:21:16Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1239#pullrequestreview-6365869178",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:review:6365868740",
+      "repo": "apache/tsfile",
+      "title": "[Java] Add a shared VariantArray for Tablet and Column",
+      "date": "2026-12-16T06:21:13Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1239#pullrequestreview-6365868740",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:review:6365868311",
+      "repo": "apache/tsfile",
+      "title": "[Java] Add a shared VariantArray for Tablet and Column",
+      "date": "2026-12-16T06:21:10Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1239#pullrequestreview-6365868311",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:review:6365867892",
+      "repo": "apache/tsfile",
+      "title": "[Java] Add a shared VariantArray for Tablet and Column",
+      "date": "2026-12-16T06:21:07Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1239#pullrequestreview-6365867892",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:review:6365867507",
+      "repo": "apache/tsfile",
+      "title": "[Java] Add a shared VariantArray for Tablet and Column",
+      "date": "2026-12-16T06:21:05Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1239#pullrequestreview-6365867507",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:review:6365867051",
+      "repo": "apache/tsfile",
+      "title": "[Java] Add a shared VariantArray for Tablet and Column",
+      "date": "2026-12-16T06:21:02Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1239#pullrequestreview-6365867051",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:review:6365866630",
+      "repo": "apache/tsfile",
+      "title": "[Java] Add a shared VariantArray for Tablet and Column",
+      "date": "2026-12-16T06:20:59Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1239#pullrequestreview-6365866630",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:review:6365866207",
+      "repo": "apache/tsfile",
+      "title": "[Java] Add a shared VariantArray for Tablet and Column",
+      "date": "2026-12-16T06:20:56Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1239#pullrequestreview-6365866207",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:review:6365865815",
+      "repo": "apache/tsfile",
+      "title": "[Java] Add a shared VariantArray for Tablet and Column",
+      "date": "2026-12-16T06:20:54Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1239#pullrequestreview-6365865815",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:review:6365865391",
+      "repo": "apache/tsfile",
+      "title": "[Java] Add a shared VariantArray for Tablet and Column",
+      "date": "2026-12-16T06:20:51Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1239#pullrequestreview-6365865391",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:review:6365864961",
+      "repo": "apache/tsfile",
+      "title": "[Java] Add a shared VariantArray for Tablet and Column",
+      "date": "2026-12-16T06:20:48Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1239#pullrequestreview-6365864961",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:review:6365864522",
+      "repo": "apache/tsfile",
+      "title": "[Java] Add a shared VariantArray for Tablet and Column",
+      "date": "2026-12-16T06:20:46Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1239#pullrequestreview-6365864522",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:review:6365864125",
+      "repo": "apache/tsfile",
+      "title": "[Java] Add a shared VariantArray for Tablet and Column",
+      "date": "2026-12-16T06:20:43Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1239#pullrequestreview-6365864125",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:review:6365863674",
+      "repo": "apache/tsfile",
+      "title": "[Java] Add a shared VariantArray for Tablet and Column",
+      "date": "2026-12-16T06:20:40Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1239#pullrequestreview-6365863674",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:review:6365863152",
+      "repo": "apache/tsfile",
+      "title": "[Java] Add a shared VariantArray for Tablet and Column",
+      "date": "2026-12-16T06:20:37Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1239#pullrequestreview-6365863152",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:review:6365862732",
+      "repo": "apache/tsfile",
+      "title": "[Java] Add a shared VariantArray for Tablet and Column",
+      "date": "2026-12-16T06:20:34Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1239#pullrequestreview-6365862732",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:review:6365855683",
+      "repo": "apache/tsfile",
+      "title": "[Java] Add a shared VariantArray for Tablet and Column",
+      "date": "2026-12-16T06:19:48Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1239#pullrequestreview-6365855683",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:review:6365854636",
+      "repo": "apache/tsfile",
+      "title": "[Java] Add a shared VariantArray for Tablet and Column",
+      "date": "2026-12-16T06:19:41Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1239#pullrequestreview-6365854636",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:review:6365854135",
+      "repo": "apache/tsfile",
+      "title": "[Java] Add a shared VariantArray for Tablet and Column",
+      "date": "2026-12-16T06:19:38Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1239#pullrequestreview-6365854135",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:review:6365853421",
+      "repo": "apache/tsfile",
+      "title": "[Java] Add a shared VariantArray for Tablet and Column",
+      "date": "2026-12-16T06:19:34Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1239#pullrequestreview-6365853421",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:commit:b0cf3b280385a022e095c4820299590a70f64bb1",
+      "repo": "apache/iotdb",
+      "title": "Expose configured Thrift connection limits on DataNodes and ConfigNodes (#19655)",
+      "date": "2026-12-16T02:09:05Z",
+      "status": "committed",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/commit/b0cf3b280385a022e095c4820299590a70f64bb1",
+      "module": null
+    },
     {
       "key": "apache/iotdb:pull:19655",
       "repo": "apache/iotdb",
       "title": "[Metrics] Expose configured Thrift connection limits on DataNodes and ConfigNodes",
       "date": "2026-12-15T10:38:54Z",
-      "status": "open",
+      "status": "merged",
       "role": "author",
       "url": "https://github.com/apache/iotdb/pull/19655",
       "module": null
@@ -30,7 +270,7 @@
       "repo": "apache/tsfile",
       "title": "[Java] Add a shared VariantArray for Tablet and Column",
       "date": "2026-12-15T06:53:28Z",
-      "status": "open",
+      "status": "merged",
       "role": "author",
       "url": "https://github.com/apache/tsfile/pull/1239",
       "module": null
@@ -2471,6 +2711,56 @@
       ]
     },
     {
+      "id": "apache/iotdb:bf267418c8177fe79224e35630ce5bd122cdc9e5",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "8f825cce06c07b2a44fb49b6949607709bf962fc",
+      "head": "bf267418c8177fe79224e35630ce5bd122cdc9e5",
+      "kind": "high-risk",
+      "paths": [
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/IoTConsensusServerImpl.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/DataRegion.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/adaptor/CompactionComponentFactory.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/adaptor/CompactionTaskFileExecutionServiceProvider.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/adaptor/ICompactionFileOperationAdaptor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/adaptor/IInnerCompactionTaskLogAdaptor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/adaptor/IInnerSpaceCompactionTaskAdaptor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/adaptor/LocalCompactionFileOperationAdaptor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/adaptor/LocalInnerSpaceCompactionTaskAdaptor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/exception/CompactionExceptionHandler.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/performer/ICompactionPerformer.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/performer/impl/FastCompactionPerformer.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/performer/impl/ReadChunkCompactionPerformer.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/recover/CompactionRecoverManager.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/recover/ICompactionRecoverTask.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/task/AbstractCompactionTask.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/task/CompactionTaskSerialID.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/task/CrossSpaceCompactionTask.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/task/InnerCompactionTaskFilesView.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/task/InnerSpaceCompactionTask.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/task/InsertionCrossSpaceCompactionTask.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/task/RepairUnsortedFileCompactionTask.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/task/SettleCompactionTask.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/utils/CompactionUtils.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/utils/MultiTsFileDeviceIterator.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/utils/executor/batch/BatchedFastAlignedSeriesCompactionExecutor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/utils/executor/batch/utils/BatchCompactionPlan.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/utils/executor/batch/utils/FirstBatchCompactionAlignedChunkWriter.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/utils/executor/batch/utils/FollowingBatchCompactionAlignedChunkWriter.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/utils/executor/fast/FastAlignedSeriesCompactionExecutor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/utils/executor/fast/FastNonAlignedSeriesCompactionExecutor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/utils/executor/fast/SeriesCompactionExecutor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/utils/executor/fast/element/ChunkMetadataElement.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/utils/executor/readchunk/ReadChunkAlignedSeriesCompactionExecutor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/utils/executor/readchunk/SingleSeriesCompactionExecutor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/utils/executor/readchunk/loader/InstantPageLoader.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/utils/writer/AbstractCompactionWriter.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/repair/RepairTimePartitionScanTask.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/schedule/CompactionScheduleContext.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/schedule/CompactionScheduler.java"
+      ]
+    },
+    {
       "id": "apache/iotdb:c2ed594d84a2db0c82984f4440dfebd047c4e53b",
       "project": "iotdb-tsfile",
       "repo": "apache/iotdb",
@@ -2724,6 +3014,27 @@
       ]
     },
     {
+      "id": "apache/tsfile:9bfc319a92f02ebd16f830f943ee8e58b84be7c9",
+      "project": "iotdb-tsfile",
+      "repo": "apache/tsfile",
+      "base": "e9af346d392ab4c8eedc176591d544c98d7e15ac",
+      "head": "9bfc319a92f02ebd16f830f943ee8e58b84be7c9",
+      "kind": "architecture",
+      "paths": [
+        "cpp/src/common/tsfile_common.cc",
+        "cpp/src/cwrapper/arrow_c.cc",
+        "cpp/src/cwrapper/tsfile_cwrapper.h",
+        "cpp/src/reader/filter/bind_expression.cc",
+        "cpp/src/reader/filter/field_filter.cc",
+        "java/tsfile/src/main/java/org/apache/tsfile/read/common/Chunk.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/write/chunk/AlignedChunkWriterImpl.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/write/chunk/ChunkWriterImpl.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/write/chunk/TimeChunkWriter.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/write/chunk/ValueChunkWriter.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/write/page/PageBodyEncoder.java"
+      ]
+    },
+    {
       "id": "apache/tsfile:aff0c3700a600a6b7aa46db0aa38c168ebc150ef",
       "project": "iotdb-tsfile",
       "repo": "apache/tsfile",
@@ -2866,6 +3177,15 @@
         "java/tsfile/src/main/java/org/apache/tsfile/utils/BloomFilter.java",
         "java/tsfile/src/main/java/org/apache/tsfile/utils/Murmur128Hash.java"
       ]
+    },
+    {
+      "id": "kvcache-ai/Mooncake:1b2ba0ebae6f5f45e5b7acbd630580b1eb8d303f",
+      "project": "mooncake-store",
+      "repo": "kvcache-ai/Mooncake",
+      "base": "5bd74bcbf1d1f709100702f56001a4da7194cd0e",
+      "head": "1b2ba0ebae6f5f45e5b7acbd630580b1eb8d303f",
+      "kind": "high-risk",
+      "paths": []
     },
     {
       "id": "kvcache-ai/Mooncake:2e4f2c8fbf63d78d2f9594e59e4504b3d5f488af",
