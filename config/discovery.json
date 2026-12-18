@@ -2,19 +2,59 @@
   "version": 1,
   "repositories": {
     "apache/iotdb": {
-      "head": "bf267418c8177fe79224e35630ce5bd122cdc9e5",
-      "scannedAt": "2026-12-17T08:39:37.403Z"
+      "head": "a7aab5ee0f161efcf62918354e91923dc622c1b8",
+      "scannedAt": "2026-12-18T08:31:53.397Z"
     },
     "apache/tsfile": {
-      "head": "9bfc319a92f02ebd16f830f943ee8e58b84be7c9",
-      "scannedAt": "2026-12-17T08:39:37.403Z"
+      "head": "79687aebc38e48a62b721abb304264dfa8761efb",
+      "scannedAt": "2026-12-18T08:31:53.397Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "1b2ba0ebae6f5f45e5b7acbd630580b1eb8d303f",
-      "scannedAt": "2026-12-17T08:39:37.403Z"
+      "head": "ccf27fb5508e28275e9d97ad5b835a14fd2e8192",
+      "scannedAt": "2026-12-18T08:31:53.397Z"
     }
   },
   "records": [
+    {
+      "key": "apache/tsfile:review:6406580442",
+      "repo": "apache/tsfile",
+      "title": "[Java] Support VARIANT fields in Tablet",
+      "date": "2026-12-18T07:46:03Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1252#pullrequestreview-6406580442",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:review:6406579926",
+      "repo": "apache/tsfile",
+      "title": "[Java] Support VARIANT fields in Tablet",
+      "date": "2026-12-18T07:46:01Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1252#pullrequestreview-6406579926",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:review:6406579302",
+      "repo": "apache/tsfile",
+      "title": "[Java] Support VARIANT fields in Tablet",
+      "date": "2026-12-18T07:45:58Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/tsfile/pull/1252#pullrequestreview-6406579302",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:pull:1252",
+      "repo": "apache/tsfile",
+      "title": "[Java] Support VARIANT fields in Tablet",
+      "date": "2026-12-17T09:59:42Z",
+      "status": "open",
+      "role": "author",
+      "url": "https://github.com/apache/tsfile/pull/1252",
+      "module": "tsfile"
+    },
     {
       "key": "apache/iotdb:pull:19682",
       "repo": "apache/iotdb",
@@ -2711,6 +2751,32 @@
       ]
     },
     {
+      "id": "apache/iotdb:a7aab5ee0f161efcf62918354e91923dc622c1b8",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "bf267418c8177fe79224e35630ce5bd122cdc9e5",
+      "head": "a7aab5ee0f161efcf62918354e91923dc622c1b8",
+      "kind": "high-risk",
+      "paths": [
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/IQueryReadLeaseHandler.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/QueryReadLeaseHandlers.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/performer/impl/FastCompactionPerformer.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/performer/impl/ReadPointCompactionPerformer.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/recover/CompactionRecoverManager.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/task/subtask/CompactionSubTaskGroup.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/task/subtask/FastCompactionPerformerSubTask.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/task/subtask/ReadPointPerformerSubTask.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/utils/executor/batch/BatchedReadChunkAlignedSeriesCompactionExecutor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/repair/RepairDataFileScanUtil.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/repair/UnsortedFileRepairTaskScheduler.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/schedule/CompactionScheduler.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/schedule/CompactionTaskManager.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/selector/estimator/AbstractCompactionEstimator.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/tsfile/TsFileResource.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/load/util/LoadUtil.java"
+      ]
+    },
+    {
       "id": "apache/iotdb:bf267418c8177fe79224e35630ce5bd122cdc9e5",
       "project": "iotdb-tsfile",
       "repo": "apache/iotdb",
@@ -2947,6 +3013,19 @@
         "cpp/src/writer/chunk_writer.cc",
         "cpp/src/writer/chunk_writer.h",
         "cpp/src/writer/tsfile_writer.cc"
+      ]
+    },
+    {
+      "id": "apache/tsfile:79687aebc38e48a62b721abb304264dfa8761efb",
+      "project": "iotdb-tsfile",
+      "repo": "apache/tsfile",
+      "base": "9bfc319a92f02ebd16f830f943ee8e58b84be7c9",
+      "head": "79687aebc38e48a62b721abb304264dfa8761efb",
+      "kind": "architecture",
+      "paths": [
+        "cpp/src/encoding/camel_encoder.h",
+        "cpp/src/reader/bloom_filter.cc",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/encoder/CamelEncoder.java"
       ]
     },
     {
@@ -3652,6 +3731,56 @@
         "mooncake-transfer-engine/src/transport/nvlink_transport/nvlink_transport.cpp",
         "mooncake-transfer-engine/tent/src/metrics/CMakeLists.txt",
         "mooncake-transfer-engine/tent/src/metrics/tent_metrics.cpp"
+      ]
+    },
+    {
+      "id": "kvcache-ai/Mooncake:ccf27fb5508e28275e9d97ad5b835a14fd2e8192",
+      "project": "mooncake-store",
+      "repo": "kvcache-ai/Mooncake",
+      "base": "1b2ba0ebae6f5f45e5b7acbd630580b1eb8d303f",
+      "head": "ccf27fb5508e28275e9d97ad5b835a14fd2e8192",
+      "kind": "high-risk",
+      "paths": [
+        "mooncake-store/benchmarks/master_trace_gate.py",
+        "mooncake-store/benchmarks/test_master_trace_tools.py",
+        "mooncake-store/benchmarks/tools/trace_to_profile.py",
+        "mooncake-store/go/build.sh",
+        "mooncake-store/include/eviction/coordinator.h",
+        "mooncake-store/include/file_storage.h",
+        "mooncake-store/include/object_metadata.h",
+        "mooncake-store/include/storage_backend.h",
+        "mooncake-store/rust/build.rs",
+        "mooncake-store/src/allocator.cpp",
+        "mooncake-store/src/common/client_buffer_allocation.cpp",
+        "mooncake-store/src/config/file_storage_config.cpp",
+        "mooncake-store/src/device/cuda_ipc_buffer.cpp",
+        "mooncake-store/src/file_storage.cpp",
+        "mooncake-transfer-engine/CMakeLists.txt",
+        "mooncake-transfer-engine/benchmark/CMakeLists.txt",
+        "mooncake-transfer-engine/benchmark/bench_config.cpp",
+        "mooncake-transfer-engine/benchmark/bench_config.h",
+        "mooncake-transfer-engine/benchmark/bench_runner.h",
+        "mooncake-transfer-engine/benchmark/main.cpp",
+        "mooncake-transfer-engine/benchmark/te_backend.cpp",
+        "mooncake-transfer-engine/benchmark/te_backend.h",
+        "mooncake-transfer-engine/benchmark/tent_backend.cpp",
+        "mooncake-transfer-engine/benchmark/tent_backend.h",
+        "mooncake-transfer-engine/benchmark/utils.cpp",
+        "mooncake-transfer-engine/benchmark/utils.h",
+        "mooncake-transfer-engine/include/config.h",
+        "mooncake-transfer-engine/include/cuda_alike.h",
+        "mooncake-transfer-engine/include/transfer_metadata.h",
+        "mooncake-transfer-engine/include/transport/nvmeof_transport/cufile_context.h",
+        "mooncake-transfer-engine/include/transport/rdma_transport/rdma_context.h",
+        "mooncake-transfer-engine/include/transport/rdma_transport/rdma_dc_context.h",
+        "mooncake-transfer-engine/include/transport/rdma_transport/rdma_transport.h",
+        "mooncake-transfer-engine/include/transport/rdma_transport/worker_pool.h",
+        "mooncake-transfer-engine/include/transport/transport.h",
+        "mooncake-transfer-engine/nvlink-allocator/CMakeLists.txt",
+        "mooncake-transfer-engine/nvlink-allocator/build.sh",
+        "mooncake-transfer-engine/nvlink-allocator/nvlink_allocator.cpp",
+        "mooncake-transfer-engine/rust/build.rs",
+        "mooncake-transfer-engine/scripts/allocator_build_common.sh"
       ]
     },
     {
