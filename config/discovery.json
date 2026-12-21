@@ -2,16 +2,16 @@
   "version": 1,
   "repositories": {
     "apache/iotdb": {
-      "head": "d57f9abcde637eaf4544f6aa1e62012b494da360",
-      "scannedAt": "2026-12-19T08:12:42.369Z"
+      "head": "6912fb8da8f096d6a44759f70db7b0bee1edc2fe",
+      "scannedAt": "2026-12-21T09:17:22.675Z"
     },
     "apache/tsfile": {
-      "head": "c3ad72343087ae9ef0faebcf7130104f90a9f318",
-      "scannedAt": "2026-12-19T08:12:42.369Z"
+      "head": "e88c9aae59fef0f0bd302b520c02d1bb7cff9e50",
+      "scannedAt": "2026-12-21T09:17:22.675Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "5370adc8975ad6971fc1fa35938d3ae5beef39e8",
-      "scannedAt": "2026-12-19T08:12:42.369Z"
+      "head": "27cc88d4f50171e416ec53244d0a4d57b04bff3b",
+      "scannedAt": "2026-12-21T09:17:22.675Z"
     }
   },
   "records": [
@@ -2721,6 +2721,18 @@
       ]
     },
     {
+      "id": "apache/iotdb:6912fb8da8f096d6a44759f70db7b0bee1edc2fe",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "d57f9abcde637eaf4544f6aa1e62012b494da360",
+      "head": "6912fb8da8f096d6a44759f70db7b0bee1edc2fe",
+      "kind": "architecture",
+      "paths": [
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/TsFileProcessor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/rescon/memory/SystemInfo.java"
+      ]
+    },
+    {
       "id": "apache/iotdb:8f825cce06c07b2a44fb49b6949607709bf962fc",
       "project": "iotdb-tsfile",
       "repo": "apache/iotdb",
@@ -3320,6 +3332,48 @@
       "head": "1b2ba0ebae6f5f45e5b7acbd630580b1eb8d303f",
       "kind": "high-risk",
       "paths": []
+    },
+    {
+      "id": "kvcache-ai/Mooncake:27cc88d4f50171e416ec53244d0a4d57b04bff3b",
+      "project": "mooncake-store",
+      "repo": "kvcache-ai/Mooncake",
+      "base": "5370adc8975ad6971fc1fa35938d3ae5beef39e8",
+      "head": "27cc88d4f50171e416ec53244d0a4d57b04bff3b",
+      "kind": "high-risk",
+      "paths": [
+        "mooncake-store/benchmarks/kv_store_bench.py",
+        "mooncake-store/include/aligned_client_buffer.h",
+        "mooncake-store/include/common/client_buffer_allocation.h",
+        "mooncake-store/include/common/incremental_node_map.h",
+        "mooncake-store/include/compression/block_codec.h",
+        "mooncake-store/include/file_storage.h",
+        "mooncake-store/include/master_client.h",
+        "mooncake-store/include/metadata/object_route.h",
+        "mooncake-store/include/real_client.h",
+        "mooncake-store/include/storage_backend.h",
+        "mooncake-store/src/CMakeLists.txt",
+        "mooncake-store/src/aligned_client_buffer.cpp",
+        "mooncake-store/src/common/client_buffer_allocation.cpp",
+        "mooncake-store/src/compression/CMakeLists.txt",
+        "mooncake-store/src/compression/block_codec.cpp",
+        "mooncake-store/src/compression/qat.cpp",
+        "mooncake-store/src/compression/transform.h",
+        "mooncake-store/src/file_storage.cpp",
+        "mooncake-store/src/real_client.cpp",
+        "mooncake-store/src/storage_backend.cpp",
+        "mooncake-transfer-engine/allocator/ascend_allocator/ascend_allocator.cpp",
+        "mooncake-transfer-engine/benchmark/scripts/run_tebench_multinode.sh",
+        "mooncake-transfer-engine/benchmark/tent_backend.cpp",
+        "mooncake-transfer-engine/include/ascend_allocator.h",
+        "mooncake-transfer-engine/include/transport/nvlink_transport/nvlink_transport.h",
+        "mooncake-transfer-engine/src/memory_location.cpp",
+        "mooncake-transfer-engine/src/transport/nvlink_transport/nvlink_transport.cpp",
+        "mooncake-transfer-engine/tent/include/tent/runtime/proxy_manager.h",
+        "mooncake-transfer-engine/tent/include/tent/transport/tpu/tpu_transport.h",
+        "mooncake-transfer-engine/tent/src/runtime/proxy_manager.cpp",
+        "mooncake-transfer-engine/tent/src/runtime/transfer_engine_impl.cpp",
+        "mooncake-transfer-engine/tent/src/transport/tpu/tpu_transport.cpp"
+      ]
     },
     {
       "id": "kvcache-ai/Mooncake:2e4f2c8fbf63d78d2f9594e59e4504b3d5f488af",
