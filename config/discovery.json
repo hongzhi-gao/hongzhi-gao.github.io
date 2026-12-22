@@ -2,16 +2,16 @@
   "version": 1,
   "repositories": {
     "apache/iotdb": {
-      "head": "6912fb8da8f096d6a44759f70db7b0bee1edc2fe",
-      "scannedAt": "2026-12-21T09:17:22.675Z"
+      "head": "43930238fda3dd279ddc16be5db1c470a5b385e3",
+      "scannedAt": "2026-12-22T09:17:07.347Z"
     },
     "apache/tsfile": {
-      "head": "e88c9aae59fef0f0bd302b520c02d1bb7cff9e50",
-      "scannedAt": "2026-12-21T09:17:22.675Z"
+      "head": "792efaa298bf1a8bc6fd19241e7c4d1d1a380080",
+      "scannedAt": "2026-12-22T09:17:07.347Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "27cc88d4f50171e416ec53244d0a4d57b04bff3b",
-      "scannedAt": "2026-12-21T09:17:22.675Z"
+      "head": "17a1abec8efe349a03d3aeb7a80a2eeb159df156",
+      "scannedAt": "2026-12-22T09:17:07.347Z"
     }
   },
   "records": [
@@ -2693,6 +2693,20 @@
       ]
     },
     {
+      "id": "apache/iotdb:43930238fda3dd279ddc16be5db1c470a5b385e3",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "6912fb8da8f096d6a44759f70db7b0bee1edc2fe",
+      "head": "43930238fda3dd279ddc16be5db1c470a5b385e3",
+      "kind": "architecture",
+      "paths": [
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/StorageEngine.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/DataRegion.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/DataRegionMetrics.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/TsFileProcessorInfoMetrics.java"
+      ]
+    },
+    {
       "id": "apache/iotdb:585d88d72ed217846eee813986ca76a772d53a82",
       "project": "iotdb-tsfile",
       "repo": "apache/iotdb",
@@ -3054,6 +3068,37 @@
       ]
     },
     {
+      "id": "apache/tsfile:792efaa298bf1a8bc6fd19241e7c4d1d1a380080",
+      "project": "iotdb-tsfile",
+      "repo": "apache/tsfile",
+      "base": "e88c9aae59fef0f0bd302b520c02d1bb7cff9e50",
+      "head": "792efaa298bf1a8bc6fd19241e7c4d1d1a380080",
+      "kind": "architecture",
+      "paths": [
+        "cpp/src/common/allocator/alloc_base.h",
+        "cpp/src/common/allocator/mem_alloc.cc",
+        "cpp/src/common/statistic.h",
+        "cpp/src/common/tsfile_common.h",
+        "cpp/src/compress/compressor_factory.h",
+        "cpp/src/encoding/decoder_factory.h",
+        "cpp/src/encoding/encoder_factory.h",
+        "cpp/src/file/restorable_tsfile_io_writer.cc",
+        "cpp/src/file/tsfile_io_writer.cc",
+        "cpp/src/file/tsfile_io_writer.h",
+        "cpp/src/reader/aligned_chunk_reader.cc",
+        "cpp/src/reader/chunk_reader.cc",
+        "cpp/src/writer/chunk_writer.cc",
+        "cpp/src/writer/page_writer.cc",
+        "cpp/src/writer/time_chunk_writer.cc",
+        "cpp/src/writer/time_chunk_writer.h",
+        "cpp/src/writer/time_page_writer.cc",
+        "cpp/src/writer/tsfile_writer.cc",
+        "cpp/src/writer/value_chunk_writer.cc",
+        "cpp/src/writer/value_chunk_writer.h",
+        "cpp/src/writer/value_page_writer.cc"
+      ]
+    },
+    {
       "id": "apache/tsfile:79687aebc38e48a62b721abb304264dfa8761efb",
       "project": "iotdb-tsfile",
       "repo": "apache/tsfile",
@@ -3322,6 +3367,56 @@
         "cpp/src/writer/tsfile_writer.cc",
         "java/tsfile/src/main/java/org/apache/tsfile/utils/BloomFilter.java",
         "java/tsfile/src/main/java/org/apache/tsfile/utils/Murmur128Hash.java"
+      ]
+    },
+    {
+      "id": "kvcache-ai/Mooncake:17a1abec8efe349a03d3aeb7a80a2eeb159df156",
+      "project": "mooncake-store",
+      "repo": "kvcache-ai/Mooncake",
+      "base": "27cc88d4f50171e416ec53244d0a4d57b04bff3b",
+      "head": "17a1abec8efe349a03d3aeb7a80a2eeb159df156",
+      "kind": "architecture",
+      "paths": [
+        "mooncake-store/include/uds_transport.h",
+        "mooncake-store/src/real_client_main.cpp",
+        "mooncake-store/src/uds_transport.cpp",
+        "mooncake-transfer-engine/allocator/ascend_allocator/CMakeLists.txt",
+        "mooncake-transfer-engine/allocator/ascend_allocator/ubdma_copy.cpp",
+        "mooncake-transfer-engine/allocator/ascend_allocator/ubdma_copy.h",
+        "mooncake-transfer-engine/benchmark/CMakeLists.txt",
+        "mooncake-transfer-engine/benchmark/bench_config.cpp",
+        "mooncake-transfer-engine/benchmark/main.cpp",
+        "mooncake-transfer-engine/benchmark/te_backend.cpp",
+        "mooncake-transfer-engine/benchmark/tent_backend.cpp",
+        "mooncake-transfer-engine/benchmark/utils.cpp",
+        "mooncake-transfer-engine/benchmark/utils.h",
+        "mooncake-transfer-engine/include/ascend_device_index.h",
+        "mooncake-transfer-engine/include/transport/ascend_transport/ascend_direct_transport/ascend_direct_transport.h",
+        "mooncake-transfer-engine/include/transport/ascend_transport/ascend_direct_transport/async_transfer_executor.h",
+        "mooncake-transfer-engine/include/transport/ascend_transport/ascend_direct_transport/local_copy_engine.h",
+        "mooncake-transfer-engine/include/transport/ascend_transport/ascend_direct_transport/sync_transfer_executor.h",
+        "mooncake-transfer-engine/include/transport/ascend_transport/ascend_direct_transport/transfer_executor_base.h",
+        "mooncake-transfer-engine/include/transport/rdma_transport/worker_pool.h",
+        "mooncake-transfer-engine/include/transport/transport.h",
+        "mooncake-transfer-engine/src/multi_transport.cpp",
+        "mooncake-transfer-engine/src/transport/ascend_transport/ascend_direct_transport/ascend_direct_transport.cpp",
+        "mooncake-transfer-engine/src/transport/ascend_transport/ascend_direct_transport/async_transfer_executor.cpp",
+        "mooncake-transfer-engine/src/transport/ascend_transport/ascend_direct_transport/local_copy_engine.cpp",
+        "mooncake-transfer-engine/src/transport/ascend_transport/ascend_direct_transport/slice_dispatcher.cpp",
+        "mooncake-transfer-engine/src/transport/ascend_transport/ascend_direct_transport/sync_transfer_executor.cpp",
+        "mooncake-transfer-engine/src/transport/ascend_transport/ascend_direct_transport/transfer_executor_base.cpp",
+        "mooncake-transfer-engine/src/transport/rdma_transport/worker_pool.cpp",
+        "mooncake-transfer-engine/tent/include/tent/transport/ascend/ascend_direct_transport.h",
+        "mooncake-transfer-engine/tent/include/tent/transport/ascend/local_copy_engine.h",
+        "mooncake-transfer-engine/tent/include/tent/transport/nvlink/nvlink_transport.h",
+        "mooncake-transfer-engine/tent/include/tent/transport/rdma/rdma_transport.h",
+        "mooncake-transfer-engine/tent/include/tent/transport/rdma/slice.h",
+        "mooncake-transfer-engine/tent/include/tent/transport/rdma/workers.h",
+        "mooncake-transfer-engine/tent/src/runtime/transfer_engine_impl.cpp",
+        "mooncake-transfer-engine/tent/src/transport/ascend/CMakeLists.txt",
+        "mooncake-transfer-engine/tent/src/transport/ascend/ascend_direct_transport.cpp",
+        "mooncake-transfer-engine/tent/src/transport/ascend/local_copy_engine.cpp",
+        "mooncake-transfer-engine/tent/src/transport/memfabric/memfabric_transport.cpp"
       ]
     },
     {
