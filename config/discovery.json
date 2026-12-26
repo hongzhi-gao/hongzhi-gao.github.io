@@ -2,19 +2,169 @@
   "version": 1,
   "repositories": {
     "apache/iotdb": {
-      "head": "7eb922757968fb52036f2faeab8aceca41cc7812",
-      "scannedAt": "2026-12-23T08:55:54.425Z"
+      "head": "da18260bafb1fe368d2f96671dbf514e9f363573",
+      "scannedAt": "2026-12-26T08:51:01.672Z"
     },
     "apache/tsfile": {
-      "head": "c9790f11d42aa54f2d029d9278eb54ec37f54c16",
-      "scannedAt": "2026-12-23T08:55:54.425Z"
+      "head": "18146079ee6e1be02bb6c15d7ee354abf3df6e86",
+      "scannedAt": "2026-12-26T08:51:01.672Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "0eb05a756d0fbad505f5688b08f6e276d419029a",
-      "scannedAt": "2026-12-23T08:55:54.425Z"
+      "head": "4bcf357e4e3598c8eb5cbb7a833019b1eead81b6",
+      "scannedAt": "2026-12-26T08:51:01.672Z"
     }
   },
   "records": [
+    {
+      "key": "apache/iotdb:pull:19807",
+      "repo": "apache/iotdb",
+      "title": "[VARIANT] Support VARIANT fields in Java Session Tablet writes",
+      "date": "2026-12-25T09:35:26Z",
+      "status": "open",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/pull/19807",
+      "module": "storage-engine"
+    },
+    {
+      "key": "apache/iotdb:review:6503776076",
+      "repo": "apache/iotdb",
+      "title": "Support VARIANT fields in SQL INSERT ... VALUES",
+      "date": "2026-12-25T03:34:44Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19793#pullrequestreview-6503776076",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:review:6503775927",
+      "repo": "apache/iotdb",
+      "title": "Support VARIANT fields in SQL INSERT ... VALUES",
+      "date": "2026-12-25T03:34:42Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19793#pullrequestreview-6503775927",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:review:6503775801",
+      "repo": "apache/iotdb",
+      "title": "Support VARIANT fields in SQL INSERT ... VALUES",
+      "date": "2026-12-25T03:34:41Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19793#pullrequestreview-6503775801",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:review:6503775657",
+      "repo": "apache/iotdb",
+      "title": "Support VARIANT fields in SQL INSERT ... VALUES",
+      "date": "2026-12-25T03:34:39Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19793#pullrequestreview-6503775657",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:review:6503775503",
+      "repo": "apache/iotdb",
+      "title": "Support VARIANT fields in SQL INSERT ... VALUES",
+      "date": "2026-12-25T03:34:37Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19793#pullrequestreview-6503775503",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:review:6503775342",
+      "repo": "apache/iotdb",
+      "title": "Support VARIANT fields in SQL INSERT ... VALUES",
+      "date": "2026-12-25T03:34:35Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19793#pullrequestreview-6503775342",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:review:6503775200",
+      "repo": "apache/iotdb",
+      "title": "Support VARIANT fields in SQL INSERT ... VALUES",
+      "date": "2026-12-25T03:34:34Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19793#pullrequestreview-6503775200",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:review:6503754779",
+      "repo": "apache/iotdb",
+      "title": "Support VARIANT fields in SQL INSERT ... VALUES",
+      "date": "2026-12-25T03:30:45Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19793#pullrequestreview-6503754779",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:review:6503715276",
+      "repo": "apache/iotdb",
+      "title": "Support VARIANT fields in SQL INSERT ... VALUES",
+      "date": "2026-12-25T03:24:12Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19793#pullrequestreview-6503715276",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:review:6503620087",
+      "repo": "apache/iotdb",
+      "title": "Support VARIANT fields in SQL INSERT ... VALUES",
+      "date": "2026-12-25T03:08:51Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19793#pullrequestreview-6503620087",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:review:6495298684",
+      "repo": "apache/iotdb",
+      "title": "Support VARIANT fields in SQL INSERT ... VALUES",
+      "date": "2026-12-24T11:10:04Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19793#pullrequestreview-6495298684",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:pull:19793",
+      "repo": "apache/iotdb",
+      "title": "Support VARIANT fields in SQL INSERT ... VALUES",
+      "date": "2026-12-24T10:15:44Z",
+      "status": "open",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/pull/19793",
+      "module": "storage-engine"
+    },
+    {
+      "key": "apache/iotdb:pull:19773",
+      "repo": "apache/iotdb",
+      "title": "[DRAFT] Support per-device VARIANT writes through SQL and Tablet",
+      "date": "2026-12-23T10:50:49Z",
+      "status": "open",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/pull/19773",
+      "module": "storage-engine"
+    },
+    {
+      "key": "apache/tsfile:pull:1304",
+      "repo": "apache/tsfile",
+      "title": "[Java] Serialize multiple VariantArray ranges as one block",
+      "date": "2026-12-23T09:59:43Z",
+      "status": "merged",
+      "role": "author",
+      "url": "https://github.com/apache/tsfile/pull/1304",
+      "module": null
+    },
     {
       "key": "apache/tsfile:review:6406580442",
       "repo": "apache/tsfile",
@@ -2907,6 +3057,37 @@
       ]
     },
     {
+      "id": "apache/iotdb:da18260bafb1fe368d2f96671dbf514e9f363573",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "7eb922757968fb52036f2faeab8aceca41cc7812",
+      "head": "da18260bafb1fe368d2f96671dbf514e9f363573",
+      "kind": "high-risk",
+      "paths": [
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/IoTConsensusServerImpl.java",
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/WriterSafeFrontierTracker.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/DataRegion.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/adaptor/IInnerSpaceCompactionTaskAdaptor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/adaptor/LocalInnerSpaceCompactionTaskAdaptor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/task/InnerSpaceCompactionTask.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/task/SettleCompactionTask.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/TsFileProcessor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/wal/buffer/WALBuffer.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/wal/checkpoint/CheckpointManager.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/wal/io/CheckpointWriter.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/wal/io/LogWriter.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/wal/io/WALByteBufReader.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/wal/io/WALInputStream.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/wal/node/WALNode.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/wal/recover/CheckpointRecoverUtils.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/wal/recover/WALNodeRecoverTask.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/wal/recover/WALRecoverManager.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/wal/utils/CheckpointFileUtils.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/load/converter/LoadTreeTsFileTabletIterator.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/load/memory/LoadTsFileParserMemoryManager.java"
+      ]
+    },
+    {
       "id": "apache/iotdb:dcd94a316defa5ec28793c5cc4dd82ba8eec7471",
       "project": "iotdb-tsfile",
       "repo": "apache/iotdb",
@@ -2967,6 +3148,30 @@
       "paths": [
         "java/tsfile/src/main/java/org/apache/tsfile/read/common/type/VariantType.java",
         "java/tsfile/src/main/java/org/apache/tsfile/write/record/Tablet.java"
+      ]
+    },
+    {
+      "id": "apache/tsfile:18146079ee6e1be02bb6c15d7ee354abf3df6e86",
+      "project": "iotdb-tsfile",
+      "repo": "apache/tsfile",
+      "base": "c9790f11d42aa54f2d029d9278eb54ec37f54c16",
+      "head": "18146079ee6e1be02bb6c15d7ee354abf3df6e86",
+      "kind": "high-risk",
+      "paths": [
+        "cpp/src/common/db_common.h",
+        "cpp/src/cwrapper/tsfile_cwrapper.h",
+        "cpp/src/encoding/alp/alp_simde.h",
+        "cpp/src/file/tsfile_io_writer.cc",
+        "cpp/src/file/tsfile_io_writer.h",
+        "cpp/src/file/utf8_file_open.h",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/decoder/AlpDecoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/file/metadata/enums/TSEncoding.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/read/common/type/DoubleType.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/read/common/type/FloatType.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/read/filter/basic/Filter.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/read/filter/operator/Or.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/read/filter/operator/TimeFilterOperators.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/write/writer/TsFileIOWriter.java"
       ]
     },
     {
@@ -3666,6 +3871,56 @@
         "mooncake-transfer-engine/src/transport/ascend_transport/ascend_direct_transport/ascend_direct_transport.cpp",
         "mooncake-transfer-engine/src/transport/nvlink_transport/nvlink_transport.cpp",
         "mooncake-transfer-engine/tent/src/python/pybind.cpp"
+      ]
+    },
+    {
+      "id": "kvcache-ai/Mooncake:4bcf357e4e3598c8eb5cbb7a833019b1eead81b6",
+      "project": "mooncake-store",
+      "repo": "kvcache-ai/Mooncake",
+      "base": "0eb05a756d0fbad505f5688b08f6e276d419029a",
+      "head": "4bcf357e4e3598c8eb5cbb7a833019b1eead81b6",
+      "kind": "high-risk",
+      "paths": [
+        "mooncake-store/benchmarks/kv_store_bench.py",
+        "mooncake-store/include/client_buffer.h",
+        "mooncake-store/include/compression/block_codec.h",
+        "mooncake-store/include/count_min_sketch.h",
+        "mooncake-store/include/device/accelerator_device.h",
+        "mooncake-store/include/device/runtime_accelerator.h",
+        "mooncake-store/include/file_interface.h",
+        "mooncake-store/include/file_storage.h",
+        "mooncake-store/include/master_config.h",
+        "mooncake-store/include/master_service.h",
+        "mooncake-store/include/offset_allocator/offset_allocator.h",
+        "mooncake-store/include/remote_buffer_grouping.h",
+        "mooncake-store/include/storage/distributed/distributed_storage_backend.h",
+        "mooncake-store/include/storage_backend.h",
+        "mooncake-store/include/transfer_task.h",
+        "mooncake-store/src/client_buffer.cpp",
+        "mooncake-store/src/client_service.cpp",
+        "mooncake-store/src/compression/block_codec.cpp",
+        "mooncake-store/src/compression/qat.cpp",
+        "mooncake-store/src/compression/transform.h",
+        "mooncake-store/src/device/cuda_like_accelerator_device.cpp",
+        "mooncake-store/src/device/runtime_accelerator.cpp",
+        "mooncake-store/src/embedded_master.cpp",
+        "mooncake-store/src/file_storage.cpp",
+        "mooncake-store/src/master_service.cpp",
+        "mooncake-store/src/offset_allocator.cpp",
+        "mooncake-store/src/storage/distributed/distributed_storage_backend.cpp",
+        "mooncake-store/src/storage_backend.cpp",
+        "mooncake-store/src/transfer_task.cpp",
+        "mooncake-store/src/uring_file.cpp",
+        "mooncake-store/src/uring_submit.h",
+        "mooncake-store/src/uring_test_hooks.h",
+        "mooncake-transfer-engine/benchmark/tent_backend.cpp",
+        "mooncake-transfer-engine/include/batch_submit.h",
+        "mooncake-transfer-engine/include/transfer_engine.h",
+        "mooncake-transfer-engine/include/transfer_metadata.h",
+        "mooncake-transfer-engine/include/transport/rdma_transport/rdma_registration_lease.h",
+        "mooncake-transfer-engine/include/transport/rdma_transport/rdma_slice_pool.h",
+        "mooncake-transfer-engine/include/transport/rdma_transport/rdma_transport.h",
+        "mooncake-transfer-engine/include/transport/transport.h"
       ]
     },
     {
