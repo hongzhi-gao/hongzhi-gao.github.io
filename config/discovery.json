@@ -3,15 +3,15 @@
   "repositories": {
     "apache/iotdb": {
       "head": "da18260bafb1fe368d2f96671dbf514e9f363573",
-      "scannedAt": "2026-12-26T08:51:01.672Z"
+      "scannedAt": "2026-12-27T09:03:29.392Z"
     },
     "apache/tsfile": {
-      "head": "18146079ee6e1be02bb6c15d7ee354abf3df6e86",
-      "scannedAt": "2026-12-26T08:51:01.672Z"
+      "head": "9ff59031bc259cb49fb18d0abc0aae20144d8099",
+      "scannedAt": "2026-12-27T09:03:29.392Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "4bcf357e4e3598c8eb5cbb7a833019b1eead81b6",
-      "scannedAt": "2026-12-26T08:51:01.672Z"
+      "head": "d40ad176ab385d2885c186d243719ee4e1d7ed96",
+      "scannedAt": "2026-12-27T09:03:29.392Z"
     }
   },
   "records": [
@@ -4374,6 +4374,49 @@
         "mooncake-transfer-engine/nvlink-allocator/nvlink_allocator.cpp",
         "mooncake-transfer-engine/rust/build.rs",
         "mooncake-transfer-engine/scripts/allocator_build_common.sh"
+      ]
+    },
+    {
+      "id": "kvcache-ai/Mooncake:d40ad176ab385d2885c186d243719ee4e1d7ed96",
+      "project": "mooncake-store",
+      "repo": "kvcache-ai/Mooncake",
+      "base": "4bcf357e4e3598c8eb5cbb7a833019b1eead81b6",
+      "head": "d40ad176ab385d2885c186d243719ee4e1d7ed96",
+      "kind": "high-risk",
+      "paths": [
+        "mooncake-transfer-engine/benchmark/bench_config.cpp",
+        "mooncake-transfer-engine/benchmark/bench_config.h",
+        "mooncake-transfer-engine/benchmark/bench_runner.cpp",
+        "mooncake-transfer-engine/benchmark/bench_runner.h",
+        "mooncake-transfer-engine/benchmark/main.cpp",
+        "mooncake-transfer-engine/benchmark/te_backend.cpp",
+        "mooncake-transfer-engine/benchmark/te_backend.h",
+        "mooncake-transfer-engine/benchmark/tent_backend.cpp",
+        "mooncake-transfer-engine/benchmark/tent_backend.h",
+        "mooncake-transfer-engine/benchmark/utils.cpp",
+        "mooncake-transfer-engine/benchmark/utils.h",
+        "mooncake-transfer-engine/include/common/bounded_batch.h",
+        "mooncake-transfer-engine/include/transfer_metadata.h",
+        "mooncake-transfer-engine/include/transport/batch_registration.h",
+        "mooncake-transfer-engine/src/transfer_metadata.cpp",
+        "mooncake-transfer-engine/src/transfer_metadata_plugin.cpp",
+        "mooncake-transfer-engine/tent/include/tent/common/config.h",
+        "mooncake-transfer-engine/tent/include/tent/runtime/transport.h",
+        "mooncake-transfer-engine/tent/include/tent/transport/fault_proxy/fault_proxy_transport.h",
+        "mooncake-transfer-engine/tent/include/tent/transport/rdma/context.h",
+        "mooncake-transfer-engine/tent/include/tent/transport/rdma/cq.h",
+        "mooncake-transfer-engine/tent/include/tent/transport/rdma/params.h",
+        "mooncake-transfer-engine/tent/include/tent/transport/rdma/rdma_transport.h",
+        "mooncake-transfer-engine/tent/include/tent/transport/rdma/workers.h",
+        "mooncake-transfer-engine/tent/src/common/config.cpp",
+        "mooncake-transfer-engine/tent/src/common/config_lifecycle.cpp",
+        "mooncake-transfer-engine/tent/src/metrics/config_loader.cpp",
+        "mooncake-transfer-engine/tent/src/runtime/transfer_engine_impl.cpp",
+        "mooncake-transfer-engine/tent/src/transport/rdma/context.cpp",
+        "mooncake-transfer-engine/tent/src/transport/rdma/cq.cpp",
+        "mooncake-transfer-engine/tent/src/transport/rdma/endpoint.cpp",
+        "mooncake-transfer-engine/tent/src/transport/rdma/rdma_transport.cpp",
+        "mooncake-transfer-engine/tent/src/transport/rdma/workers.cpp"
       ]
     },
     {
