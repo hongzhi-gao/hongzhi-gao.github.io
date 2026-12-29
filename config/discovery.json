@@ -2,19 +2,29 @@
   "version": 1,
   "repositories": {
     "apache/iotdb": {
-      "head": "e71a6963ce0791b4dbbf56fb611b086bbfa6301d",
-      "scannedAt": "2026-12-28T10:00:17.674Z"
+      "head": "c46ec2abba2901ec399615aa744db23fb17ed45e",
+      "scannedAt": "2026-12-29T09:47:09.786Z"
     },
     "apache/tsfile": {
       "head": "9ff59031bc259cb49fb18d0abc0aae20144d8099",
-      "scannedAt": "2026-12-28T10:00:17.674Z"
+      "scannedAt": "2026-12-29T09:47:09.786Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "174dca0cd18f53d42cd3619d7c11ce7d037f691e",
-      "scannedAt": "2026-12-28T10:00:17.674Z"
+      "head": "7d219b2b1f7331becc66e815edd1adfe70197972",
+      "scannedAt": "2026-12-29T09:47:09.786Z"
     }
   },
   "records": [
+    {
+      "key": "apache/iotdb:review:6539962619",
+      "repo": "apache/iotdb",
+      "title": "build the initial frame for variant type in schemaRegion and tableDeviceSchemaCache",
+      "date": "2026-12-29T04:17:29Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19835#pullrequestreview-6539962619",
+      "module": null
+    },
     {
       "key": "apache/iotdb:pull:19807",
       "repo": "apache/iotdb",
@@ -140,7 +150,7 @@
       "repo": "apache/iotdb",
       "title": "Support VARIANT fields in SQL INSERT ... VALUES",
       "date": "2026-12-24T10:15:44Z",
-      "status": "open",
+      "status": "merged",
       "role": "author",
       "url": "https://github.com/apache/iotdb/pull/19793",
       "module": "storage-engine"
@@ -2801,6 +2811,20 @@
       ]
     },
     {
+      "id": "apache/iotdb:19793",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "c86ff5e7c79ce4a3759c0c022d152d2d8ec38607",
+      "head": "b29d942f8d5a517cd1bbb7a014705e2972c47627",
+      "number": 19793,
+      "kind": "high-risk",
+      "paths": [
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/TsFileProcessor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/wal/recover/file/UnsealedTsFileRecoverPerformer.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/rescon/memory/PrimitiveArrayManager.java"
+      ]
+    },
+    {
       "id": "apache/iotdb:3532cc6a3cd26a05102c8708ecfee8d4649bb891",
       "project": "iotdb-tsfile",
       "repo": "apache/iotdb",
@@ -3041,6 +3065,19 @@
       "paths": [
         "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/performer/impl/ReadChunkCompactionPerformer.java",
         "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/execute/utils/executor/readchunk/AlignedSeriesCompactionExecutor.java"
+      ]
+    },
+    {
+      "id": "apache/iotdb:c46ec2abba2901ec399615aa744db23fb17ed45e",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "e71a6963ce0791b4dbbf56fb611b086bbfa6301d",
+      "head": "c46ec2abba2901ec399615aa744db23fb17ed45e",
+      "kind": "high-risk",
+      "paths": [
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/DataRegion.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/wal/buffer/AbstractWALBuffer.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/wal/io/LogWriter.java"
       ]
     },
     {
@@ -4052,6 +4089,15 @@
         "mooncake-transfer-engine/src/transport/ascend_transport/ascend_direct_transport/async_transfer_executor.cpp",
         "mooncake-transfer-engine/src/transport/ascend_transport/ascend_direct_transport/host_memory_pin.cpp"
       ]
+    },
+    {
+      "id": "kvcache-ai/Mooncake:7d219b2b1f7331becc66e815edd1adfe70197972",
+      "project": "mooncake-store",
+      "repo": "kvcache-ai/Mooncake",
+      "base": "174dca0cd18f53d42cd3619d7c11ce7d037f691e",
+      "head": "7d219b2b1f7331becc66e815edd1adfe70197972",
+      "kind": "high-risk",
+      "paths": []
     },
     {
       "id": "kvcache-ai/Mooncake:8711b303a21c83a9305f476a019d5593b17cc2e0",
