@@ -2,19 +2,39 @@
   "version": 1,
   "repositories": {
     "apache/iotdb": {
-      "head": "c46ec2abba2901ec399615aa744db23fb17ed45e",
-      "scannedAt": "2026-12-29T09:47:09.786Z"
+      "head": "c72bd1582fea2708cca4bdc1c05cf9c3a64e84bc",
+      "scannedAt": "2026-12-30T09:38:21.429Z"
     },
     "apache/tsfile": {
-      "head": "9ff59031bc259cb49fb18d0abc0aae20144d8099",
-      "scannedAt": "2026-12-29T09:47:09.786Z"
+      "head": "c7fdcc3b963c4ad03cc7dd73c200965c27368ac0",
+      "scannedAt": "2026-12-30T09:38:21.429Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "7d219b2b1f7331becc66e815edd1adfe70197972",
-      "scannedAt": "2026-12-29T09:47:09.786Z"
+      "head": "ef7921b7edf18147fb703e50886164b2067c9530",
+      "scannedAt": "2026-12-30T09:38:21.429Z"
     }
   },
   "records": [
+    {
+      "key": "apache/iotdb:commit:c2f7cb158d4b35b6282371eb4f8889f33a3c2655",
+      "repo": "apache/iotdb",
+      "title": "Fix ACCOUNT UNLOCK permission checks in the table model (#19853)",
+      "date": "2026-12-30T02:06:25Z",
+      "status": "committed",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/commit/c2f7cb158d4b35b6282371eb4f8889f33a3c2655",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:pull:19853",
+      "repo": "apache/iotdb",
+      "title": "Fix ACCOUNT UNLOCK permission checks in the table model",
+      "date": "2026-12-29T09:47:31Z",
+      "status": "merged",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/pull/19853",
+      "module": null
+    },
     {
       "key": "apache/iotdb:review:6539962619",
       "repo": "apache/iotdb",
@@ -3081,6 +3101,19 @@
       ]
     },
     {
+      "id": "apache/iotdb:c72bd1582fea2708cca4bdc1c05cf9c3a64e84bc",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "c46ec2abba2901ec399615aa744db23fb17ed45e",
+      "head": "c72bd1582fea2708cca4bdc1c05cf9c3a64e84bc",
+      "kind": "high-risk",
+      "paths": [
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/IoTConsensus.java",
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/IoTConsensusServerImpl.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/tsfile/TsFileManager.java"
+      ]
+    },
+    {
       "id": "apache/iotdb:d57f9abcde637eaf4544f6aa1e62012b494da360",
       "project": "iotdb-tsfile",
       "repo": "apache/iotdb",
@@ -3566,6 +3599,56 @@
         "cpp/src/writer/tsfile_writer.cc",
         "cpp/src/writer/value_chunk_writer.cc",
         "cpp/src/writer/value_page_writer.cc"
+      ]
+    },
+    {
+      "id": "apache/tsfile:c7fdcc3b963c4ad03cc7dd73c200965c27368ac0",
+      "project": "iotdb-tsfile",
+      "repo": "apache/tsfile",
+      "base": "9ff59031bc259cb49fb18d0abc0aae20144d8099",
+      "head": "c7fdcc3b963c4ad03cc7dd73c200965c27368ac0",
+      "kind": "high-risk",
+      "paths": [
+        "cpp/src/CMakeLists.txt",
+        "cpp/src/common/db_common.h",
+        "cpp/src/common/global.cc",
+        "cpp/src/common/global.h",
+        "cpp/src/cwrapper/tsfile_cwrapper.h",
+        "cpp/src/encoding/CMakeLists.txt",
+        "cpp/src/encoding/decoder_factory.h",
+        "cpp/src/encoding/double_sprintz_decoder.h",
+        "cpp/src/encoding/encoder_factory.h",
+        "cpp/src/encoding/float_sprintz_decoder.h",
+        "cpp/src/encoding/int32_sprintz_decoder.h",
+        "cpp/src/encoding/int64_sprintz_decoder.h",
+        "cpp/src/encoding/numeric/adaptive.cc",
+        "cpp/src/encoding/numeric/block.h",
+        "cpp/src/encoding/numeric/bos.cc",
+        "cpp/src/encoding/numeric/corad.cc",
+        "cpp/src/encoding/numeric/decimal.h",
+        "cpp/src/encoding/numeric/floating.cc",
+        "cpp/src/encoding/numeric/fpcompress.cc",
+        "cpp/src/encoding/numeric/fpzip.cc",
+        "cpp/src/encoding/numeric/integer.cc",
+        "cpp/src/encoding/numeric/numeric_codec.cc",
+        "cpp/src/encoding/numeric/numeric_codec.h",
+        "cpp/src/encoding/numeric/prediction.cc",
+        "cpp/src/encoding/numeric/rans.cc",
+        "cpp/src/encoding/rlbe_encoder.h",
+        "cpp/src/encoding/sprintz_decoder.h",
+        "cpp/src/file/restorable_tsfile_io_writer.cc",
+        "cpp/src/reader/aligned_chunk_reader.cc",
+        "cpp/src/reader/aligned_chunk_reader.h",
+        "cpp/src/reader/chunk_codec.cc",
+        "cpp/src/reader/chunk_codec.h",
+        "cpp/src/reader/chunk_reader.cc",
+        "cpp/src/reader/chunk_reader.h",
+        "cpp/src/reader/filter/field_filter.cc",
+        "cpp/src/reader/qds_without_timegenerator.cc",
+        "java/tsfile/src/main/java/org/apache/tsfile/common/conf/TSFileConfig.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/decoder/DoubleSprintzDecoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/decoder/FloatSprintzDecoder.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/encoding/decoder/IntSprintzDecoder.java"
       ]
     },
     {
@@ -4523,6 +4606,56 @@
         "mooncake-transfer-engine/tent/src/transport/rdma/endpoint.cpp",
         "mooncake-transfer-engine/tent/src/transport/rdma/rdma_transport.cpp",
         "mooncake-transfer-engine/tent/src/transport/rdma/workers.cpp"
+      ]
+    },
+    {
+      "id": "kvcache-ai/Mooncake:ef7921b7edf18147fb703e50886164b2067c9530",
+      "project": "mooncake-store",
+      "repo": "kvcache-ai/Mooncake",
+      "base": "7d219b2b1f7331becc66e815edd1adfe70197972",
+      "head": "ef7921b7edf18147fb703e50886164b2067c9530",
+      "kind": "high-risk",
+      "paths": [
+        "mooncake-store/conf/master.yaml",
+        "mooncake-store/include/client_service.h",
+        "mooncake-store/include/ha/oplog/oplog_applier.h",
+        "mooncake-store/include/ha/oplog/oplog_types.h",
+        "mooncake-store/include/ha/standby_metadata_store.h",
+        "mooncake-store/include/master_client.h",
+        "mooncake-store/include/master_config.h",
+        "mooncake-store/include/master_rpc_contract.h",
+        "mooncake-store/include/master_service.h",
+        "mooncake-store/include/metadata_store.h",
+        "mooncake-store/include/real_client.h",
+        "mooncake-store/include/rpc_service.h",
+        "mooncake-store/include/weight_management.h",
+        "mooncake-store/include/weight_metadata_store.h",
+        "mooncake-store/include/weight_store_backend.h",
+        "mooncake-store/include/weight_store_manager.h",
+        "mooncake-store/src/client_service.cpp",
+        "mooncake-store/src/common/client_buffer_allocation.cpp",
+        "mooncake-store/src/config/egm_store_pool_config.cpp",
+        "mooncake-store/src/config/egm_store_pool_config.h",
+        "mooncake-store/src/ha/oplog/oplog_applier.cpp",
+        "mooncake-store/src/ha/standby_metadata_store.cpp",
+        "mooncake-store/src/master.cpp",
+        "mooncake-store/src/master_client.cpp",
+        "mooncake-store/src/master_service.cpp",
+        "mooncake-store/src/master_store_backend.cpp",
+        "mooncake-store/src/real_client.cpp",
+        "mooncake-store/src/rpc_service.cpp",
+        "mooncake-store/src/weight_metadata_store.cpp",
+        "mooncake-store/src/weight_store_manager.cpp",
+        "mooncake-transfer-engine/include/transfer_engine.h",
+        "mooncake-transfer-engine/include/transfer_metadata.h",
+        "mooncake-transfer-engine/include/transport/rdma_transport/rdma_endpoint.h",
+        "mooncake-transfer-engine/src/transfer_engine.cpp",
+        "mooncake-transfer-engine/src/transfer_metadata.cpp",
+        "mooncake-transfer-engine/src/transport/kunpeng_transport/urma/mock_urma.cpp",
+        "mooncake-transfer-engine/src/transport/kunpeng_transport/urma/mock_urma_init.h",
+        "mooncake-transfer-engine/src/transport/kunpeng_transport/urma/urma_endpoint.cpp",
+        "mooncake-transfer-engine/src/transport/rdma_transport/rdma_endpoint.cpp",
+        "mooncake-transfer-engine/tent/include/tent/common/types.h"
       ]
     },
     {
