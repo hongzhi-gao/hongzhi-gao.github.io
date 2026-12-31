@@ -2,19 +2,89 @@
   "version": 1,
   "repositories": {
     "apache/iotdb": {
-      "head": "c72bd1582fea2708cca4bdc1c05cf9c3a64e84bc",
-      "scannedAt": "2026-12-30T09:38:21.429Z"
+      "head": "c199d0dde73788b86d4d12e16f544bf80586dfdd",
+      "scannedAt": "2026-12-31T09:38:45.738Z"
     },
     "apache/tsfile": {
-      "head": "c7fdcc3b963c4ad03cc7dd73c200965c27368ac0",
-      "scannedAt": "2026-12-30T09:38:21.429Z"
+      "head": "6fefceedd842d0b6805e2024c3b0c1a370cb3a3f",
+      "scannedAt": "2026-12-31T09:38:45.738Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "ef7921b7edf18147fb703e50886164b2067c9530",
-      "scannedAt": "2026-12-30T09:38:21.429Z"
+      "head": "44a3ce8251555f9a155d6b5fe719b17042b76204",
+      "scannedAt": "2026-12-31T09:38:45.738Z"
     }
   },
   "records": [
+    {
+      "key": "apache/iotdb:pull:19884",
+      "repo": "apache/iotdb",
+      "title": "[rc/variant] Resolve merge conflicts in TsFileProcessor",
+      "date": "2026-12-31T07:16:51Z",
+      "status": "merged",
+      "role": "author",
+      "url": "https://github.com/apache/iotdb/pull/19884",
+      "module": "storage-engine"
+    },
+    {
+      "key": "apache/iotdb:review:6569930700",
+      "repo": "apache/iotdb",
+      "title": "[VARIANT] Support VARIANT fields in Java Session Tablet writes",
+      "date": "2026-12-31T03:52:04Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19807#pullrequestreview-6569930700",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:review:6569930197",
+      "repo": "apache/iotdb",
+      "title": "[VARIANT] Support VARIANT fields in Java Session Tablet writes",
+      "date": "2026-12-31T03:51:58Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19807#pullrequestreview-6569930197",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:review:6569929943",
+      "repo": "apache/iotdb",
+      "title": "[VARIANT] Support VARIANT fields in Java Session Tablet writes",
+      "date": "2026-12-31T03:51:55Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19807#pullrequestreview-6569929943",
+      "module": null
+    },
+    {
+      "key": "apache/iotdb:review:6569929582",
+      "repo": "apache/iotdb",
+      "title": "[VARIANT] Support VARIANT fields in Java Session Tablet writes",
+      "date": "2026-12-31T03:51:51Z",
+      "status": "reviewed",
+      "role": "reviewer",
+      "url": "https://github.com/apache/iotdb/pull/19807#pullrequestreview-6569929582",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:pull:1345",
+      "repo": "apache/tsfile",
+      "title": "[Java] Copy dense VariantArray ranges into typed arrays",
+      "date": "2026-12-31T03:24:16Z",
+      "status": "merged",
+      "role": "author",
+      "url": "https://github.com/apache/tsfile/pull/1345",
+      "module": null
+    },
+    {
+      "key": "apache/tsfile:pull:1343",
+      "repo": "apache/tsfile",
+      "title": "Support VARIANT in the C++ SDK",
+      "date": "2026-12-30T12:03:02Z",
+      "status": "open",
+      "role": "author",
+      "url": "https://github.com/apache/tsfile/pull/1343",
+      "module": "tsfile"
+    },
     {
       "key": "apache/iotdb:commit:c2f7cb158d4b35b6282371eb4f8889f33a3c2655",
       "repo": "apache/iotdb",
@@ -2845,6 +2915,18 @@
       ]
     },
     {
+      "id": "apache/iotdb:19884",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "b0026ccd9c8c733fadf0ed7d739cb34ba3981d2c",
+      "head": "2526ab8a8e1144289271478d97007f04ae41f46f",
+      "number": 19884,
+      "kind": "architecture",
+      "paths": [
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/TsFileProcessor.java"
+      ]
+    },
+    {
       "id": "apache/iotdb:3532cc6a3cd26a05102c8708ecfee8d4649bb891",
       "project": "iotdb-tsfile",
       "repo": "apache/iotdb",
@@ -3073,6 +3155,17 @@
         "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/repair/RepairTimePartitionScanTask.java",
         "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/schedule/CompactionScheduleContext.java",
         "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/compaction/schedule/CompactionScheduler.java"
+      ]
+    },
+    {
+      "id": "apache/iotdb:c199d0dde73788b86d4d12e16f544bf80586dfdd",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "c72bd1582fea2708cca4bdc1c05cf9c3a64e84bc",
+      "head": "c199d0dde73788b86d4d12e16f544bf80586dfdd",
+      "kind": "high-risk",
+      "paths": [
+        "iotdb-core/consensus/src/main/java/org/apache/iotdb/consensus/iot/WriterSafeFrontierTracker.java"
       ]
     },
     {
@@ -3380,6 +3473,47 @@
         "cpp/src/writer/chunk_writer.cc",
         "cpp/src/writer/chunk_writer.h",
         "cpp/src/writer/tsfile_writer.cc"
+      ]
+    },
+    {
+      "id": "apache/tsfile:6fefceedd842d0b6805e2024c3b0c1a370cb3a3f",
+      "project": "iotdb-tsfile",
+      "repo": "apache/tsfile",
+      "base": "c7fdcc3b963c4ad03cc7dd73c200965c27368ac0",
+      "head": "6fefceedd842d0b6805e2024c3b0c1a370cb3a3f",
+      "kind": "high-risk",
+      "paths": [
+        "cpp/src/common/allocator/byte_stream.h",
+        "cpp/src/common/allocator/my_string.h",
+        "cpp/src/common/statistic.h",
+        "cpp/src/encoding/double_sprintz_decoder.h",
+        "cpp/src/encoding/float_sprintz_decoder.h",
+        "cpp/src/encoding/int32_sprintz_decoder.h",
+        "cpp/src/encoding/int64_sprintz_decoder.h",
+        "cpp/src/encoding/sprintz_decoder.h",
+        "java/tsfile/src/main/java/org/apache/tsfile/common/conf/TSFileConfig.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/common/conf/TSFileDescriptor.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/compress/ICompressor.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/file/header/PageHeader.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/file/metadata/statistics/BinaryStatistics.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/file/metadata/statistics/BooleanStatistics.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/file/metadata/statistics/DoubleStatistics.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/file/metadata/statistics/FloatStatistics.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/file/metadata/statistics/IntegerStatistics.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/file/metadata/statistics/LongStatistics.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/file/metadata/statistics/Statistics.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/file/metadata/statistics/StringStatistics.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/file/metadata/statistics/TimeStatistics.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/read/TsFileSequenceReader.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/read/reader/TsFileLastReader.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/utils/ReadWriteIOUtils.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/utils/TsFileSketchTool.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/write/chunk/AlignedChunkWriterImpl.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/write/chunk/TimeChunkWriter.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/write/chunk/ValueChunkWriter.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/write/page/TimePageWriter.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/write/writer/TsFileIOWriter.java",
+        "java/tsfile/src/main/java/org/apache/tsfile/write/writer/tsmiterator/TSMIterator.java"
       ]
     },
     {
@@ -4051,6 +4185,51 @@
         "mooncake-transfer-engine/src/transport/ascend_transport/ascend_direct_transport/ascend_direct_transport.cpp",
         "mooncake-transfer-engine/src/transport/nvlink_transport/nvlink_transport.cpp",
         "mooncake-transfer-engine/tent/src/python/pybind.cpp"
+      ]
+    },
+    {
+      "id": "kvcache-ai/Mooncake:44a3ce8251555f9a155d6b5fe719b17042b76204",
+      "project": "mooncake-store",
+      "repo": "kvcache-ai/Mooncake",
+      "base": "ef7921b7edf18147fb703e50886164b2067c9530",
+      "head": "44a3ce8251555f9a155d6b5fe719b17042b76204",
+      "kind": "architecture",
+      "paths": [
+        "mooncake-store/benchmarks/CMakeLists.txt",
+        "mooncake-store/benchmarks/storage_backend_bench.cpp",
+        "mooncake-store/benchmarks/store_cluster_bench.cpp",
+        "mooncake-store/benchmarks/store_kv_bench.py",
+        "mooncake-store/benchmarks/store_owner_push_bench.cpp",
+        "mooncake-store/benchmarks/store_ranges_bench.cpp",
+        "mooncake-store/benchmarks/test_storage_backend_bench.py",
+        "mooncake-store/benchmarks/test_store_kv_bench.py",
+        "mooncake-store/include/client_service.h",
+        "mooncake-store/include/file_storage.h",
+        "mooncake-store/include/gather_read.h",
+        "mooncake-store/include/offload_read_executor_config.h",
+        "mooncake-store/include/real_client.h",
+        "mooncake-store/include/storage_backend.h",
+        "mooncake-store/include/transfer_task.h",
+        "mooncake-store/src/client_service.cpp",
+        "mooncake-store/src/config/file_storage_config.cpp",
+        "mooncake-store/src/file_storage.cpp",
+        "mooncake-store/src/gather_read.cpp",
+        "mooncake-store/src/real_client.cpp",
+        "mooncake-store/src/storage_backend.cpp",
+        "mooncake-store/src/transfer_task.cpp",
+        "mooncake-transfer-engine/benchmark/bench_config.cpp",
+        "mooncake-transfer-engine/benchmark/bench_runner.h",
+        "mooncake-transfer-engine/benchmark/main.cpp",
+        "mooncake-transfer-engine/benchmark/te_backend.cpp",
+        "mooncake-transfer-engine/benchmark/tent_backend.cpp",
+        "mooncake-transfer-engine/benchmark/utils.cpp",
+        "mooncake-transfer-engine/benchmark/utils.h",
+        "mooncake-transfer-engine/include/transport/rdma_transport/endpoint_store.h",
+        "mooncake-transfer-engine/src/transport/rdma_transport/endpoint_store.cpp",
+        "mooncake-transfer-engine/src/transport/rdma_transport/rdma_endpoint.cpp",
+        "mooncake-transfer-engine/tent/include/tent/transport/rdma/idle_yield.h",
+        "mooncake-transfer-engine/tent/include/tent/transport/rdma/workers.h",
+        "mooncake-transfer-engine/tent/src/transport/rdma/workers.cpp"
       ]
     },
     {
