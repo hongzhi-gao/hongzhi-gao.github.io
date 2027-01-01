@@ -2,16 +2,16 @@
   "version": 1,
   "repositories": {
     "apache/iotdb": {
-      "head": "c199d0dde73788b86d4d12e16f544bf80586dfdd",
-      "scannedAt": "2026-12-31T09:38:45.738Z"
+      "head": "a1926221577cd1eea6915b7f189acf7c59825feb",
+      "scannedAt": "2027-01-01T09:57:24.249Z"
     },
     "apache/tsfile": {
-      "head": "6fefceedd842d0b6805e2024c3b0c1a370cb3a3f",
-      "scannedAt": "2026-12-31T09:38:45.738Z"
+      "head": "02dd8934c30eeb19d154ce4a9b95b459b0b36733",
+      "scannedAt": "2027-01-01T09:57:24.249Z"
     },
     "kvcache-ai/Mooncake": {
-      "head": "44a3ce8251555f9a155d6b5fe719b17042b76204",
-      "scannedAt": "2026-12-31T09:38:45.738Z"
+      "head": "4764cb8e3308a5d706e3c899b1ea7ef5c10890a0",
+      "scannedAt": "2027-01-01T09:57:24.249Z"
     }
   },
   "records": [
@@ -120,7 +120,7 @@
       "repo": "apache/iotdb",
       "title": "[VARIANT] Support VARIANT fields in Java Session Tablet writes",
       "date": "2026-12-25T09:35:26Z",
-      "status": "open",
+      "status": "merged",
       "role": "author",
       "url": "https://github.com/apache/iotdb/pull/19807",
       "module": "storage-engine"
@@ -2915,6 +2915,21 @@
       ]
     },
     {
+      "id": "apache/iotdb:19807",
+      "project": "iotdb-tsfile",
+      "repo": "apache/iotdb",
+      "base": "e0aec9595850b76dea1b537f8d794cf62160f772",
+      "head": "22f5054ec05ed56de662687d710c4b9901c8b939",
+      "number": 19807,
+      "kind": "high-risk",
+      "paths": [
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/AbstractMemTable.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/AlignedWritableMemChunk.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/TsFileProcessor.java",
+        "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/wal/buffer/WALBuffer.java"
+      ]
+    },
+    {
       "id": "apache/iotdb:19884",
       "project": "iotdb-tsfile",
       "repo": "apache/iotdb",
@@ -3309,6 +3324,18 @@
         "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/TsFileProcessor.java",
         "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/dataregion/memtable/WritableMemChunkGroup.java",
         "iotdb-core/datanode/src/main/java/org/apache/iotdb/db/storageengine/rescon/memory/MemTableManager.java"
+      ]
+    },
+    {
+      "id": "apache/tsfile:02dd8934c30eeb19d154ce4a9b95b459b0b36733",
+      "project": "iotdb-tsfile",
+      "repo": "apache/tsfile",
+      "base": "6fefceedd842d0b6805e2024c3b0c1a370cb3a3f",
+      "head": "02dd8934c30eeb19d154ce4a9b95b459b0b36733",
+      "kind": "architecture",
+      "paths": [
+        "cpp/src/writer/time_chunk_writer.h",
+        "cpp/src/writer/tsfile_writer.cc"
       ]
     },
     {
@@ -4230,6 +4257,22 @@
         "mooncake-transfer-engine/tent/include/tent/transport/rdma/idle_yield.h",
         "mooncake-transfer-engine/tent/include/tent/transport/rdma/workers.h",
         "mooncake-transfer-engine/tent/src/transport/rdma/workers.cpp"
+      ]
+    },
+    {
+      "id": "kvcache-ai/Mooncake:4764cb8e3308a5d706e3c899b1ea7ef5c10890a0",
+      "project": "mooncake-store",
+      "repo": "kvcache-ai/Mooncake",
+      "base": "44a3ce8251555f9a155d6b5fe719b17042b76204",
+      "head": "4764cb8e3308a5d706e3c899b1ea7ef5c10890a0",
+      "kind": "high-risk",
+      "paths": [
+        "mooncake-transfer-engine/benchmark/main.cpp",
+        "mooncake-transfer-engine/include/transport/intranode_nvlink_transport/intranode_nvlink_transport.h",
+        "mooncake-transfer-engine/include/transport/nvlink_remap.h",
+        "mooncake-transfer-engine/src/transfer_metadata.cpp",
+        "mooncake-transfer-engine/src/transport/intranode_nvlink_transport/intranode_nvlink_transport.cpp",
+        "mooncake-transfer-engine/src/transport/nvlink_transport/nvlink_transport.cpp"
       ]
     },
     {
